@@ -1,0 +1,3343 @@
+{
+ "marca": {
+  "nombre": "WOLF PATROL",
+  "web": "wolfpatrol.cl",
+  "lema": "La manada se cuida",
+  "mascota": "Sandi (la sandia-maniqui de las pruebas)",
+  "colores": {
+   "c": "#15181C",
+   "n": "#FF6A13",
+   "a": "#FFC400",
+   "r": "#D7261E",
+   "v": "#1E8E3E",
+   "p": "#7B3FBF",
+   "b": "#FFFFFF"
+  },
+  "fuente": "Impact"
+ },
+ "descargo_salud": "No reemplaza la atencion medica. SAMU 131.",
+ "reels": [
+  {
+   "num": 1,
+   "slug": "golpe-de-calor-senales",
+   "tema": "Golpe de calor: las senales",
+   "serie": "Calor en faena",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Mándaselo a tu cuadrilla.",
+   "urgencia": "Hacerlo YA: alerta de calor DMC hasta el 17-dic y verano sobre lo normal.",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Tu compañero dejó de sudar y está rojo? No es cansancio.",
+     "pantalla": "DEJÓ DE SUDAR",
+     "visual": "Plano cerrado a un casco bajo el sol; texto golpea en el segundo 0."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Lo más peligroso del calor no es la sed.",
+     "pantalla": "NO ES LA SED",
+     "visual": "Termómetro grande subiendo en pantalla."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "3 señales de golpe de calor que casi nadie ve.",
+     "pantalla": "3 SEÑALES",
+     "visual": "Tres iconos de alerta que aparecen de a uno."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Si está confundido, no le des agua. Esto sí.",
+     "pantalla": "NO LE DES AGUA",
+     "visual": "Mano rechazando un vaso, corte seco."
+    },
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(sin voz) Sirena + texto: si no suda, llama al 131.",
+     "pantalla": "SI NO SUDA: 131",
+     "visual": "Pantalla roja parpadeando 2 veces."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.1,
+     "voz": "¿Tu compañero dejó de sudar y está rojo? No es cansancio.",
+     "texto": "DEJÓ DE SUDAR",
+     "sub": "y está rojo",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "trabajador con casco bajo sol fuerte (contrapicado)",
+       "archivo": "01-01-1-foto"
+      }
+     ],
+     "sfx": "sirena",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.1
+    },
+    {
+     "dur": 2.7,
+     "voz": "Es golpe de calor. Cada minuto cuenta.",
+     "texto": "ES GOLPE DE CALOR",
+     "sub": "cada minuto cuenta",
+     "icono": "reloj",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 2,
+     "t0": 4.1,
+     "t1": 6.8
+    },
+    {
+     "dur": 2.4,
+     "voz": "Uno: piel roja y caliente.",
+     "texto": "1 · PIEL ROJA Y CALIENTE",
+     "sub": "",
+     "icono": "sol",
+     "anim": "zi",
+     "fondo": "n",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "cara/cuello enrojecido (o ilustración)",
+       "archivo": "01-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 6.8,
+     "t1": 9.2
+    },
+    {
+     "dur": 2.4,
+     "voz": "Dos: confusión y pulso acelerado.",
+     "texto": "2 · CONFUSIÓN Y PULSO RÁPIDO",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 9.2,
+     "t1": 11.6
+    },
+    {
+     "dur": 2.4,
+     "voz": "Ahora lo importante: los primeros segundos.",
+     "texto": "LO IMPORTANTE",
+     "sub": "primeros segundos",
+     "icono": "reloj",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 11.6,
+     "t1": 14.0
+    },
+    {
+     "dur": 2.4,
+     "voz": "Uno: llama al SAMU, el 131.",
+     "texto": "1 · LLAMA AL 131",
+     "sub": "SAMU",
+     "icono": "alerta",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 6,
+     "t0": 14.0,
+     "t1": 16.4
+    },
+    {
+     "dur": 3.7,
+     "voz": "Dos: a la sombra, y piel mojada con agua fresca.",
+     "texto": "2 · SOMBRA + AGUA FRESCA EN LA PIEL",
+     "sub": "",
+     "icono": "gota",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "alguien mojando brazo/cuello con agua (opcional)",
+       "archivo": "01-07-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 7,
+     "t0": 16.4,
+     "t1": 20.1
+    },
+    {
+     "dur": 4.1,
+     "voz": "Tres: no lo dejes solo. Confundido o vomitando: nada de líquidos.",
+     "texto": "3 · NO LO DEJES SOLO",
+     "sub": "confundido o vomita: no beber",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 8,
+     "t0": 20.1,
+     "t1": 24.2
+    },
+    {
+     "dur": 3.1,
+     "voz": "Mándaselo a tu cuadrilla. La manada se cuida.",
+     "texto": "MÁNDASELO A TU CUADRILLA",
+     "sub": "No reemplaza la atención médica · SAMU 131",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 9,
+     "t0": 24.2,
+     "t1": 27.3
+    }
+   ],
+   "caption": "Dejó de sudar y está rojo: no es cansancio. 🚨 Guarda las 3 señales y mándaselas a tu cuadrilla. 🐺\nFuente: ISL, campaña verano 2025–2026 [VERIFICAR vigencia]. No reemplaza la atención médica. SAMU 131.",
+   "hashtags": "#golpedecalor #calorextremo #primerosauxilios #seguridadlaboral #WolfPatrol",
+   "portada": "DEJÓ DE SUDAR",
+   "variante": "Ángulo B: arrancar con la acción (alguien se desploma en sombra) y revelar al final el texto 'si no suda: 131'.",
+   "verificar": [
+    "Fuente ISL verano 2025-2026 (viene de tu reel anterior)."
+   ],
+   "duracion": 27.3,
+   "palabras": 69,
+   "ritmo": 2.53
+  },
+  {
+   "num": 2,
+   "slug": "lo-que-tu-empresa-debe-darte-con-calor",
+   "tema": "Lo que tu empresa DEBE darte con calor",
+   "serie": "Tus derechos en faena",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Mándaselo a tu jefe.",
+   "urgencia": "Hacerlo YA (calor).",
+   "hooks": [
+    {
+     "tipo": "Contradicción",
+     "verbal": "Si tu jefe no te dio esto, no te está cumpliendo.",
+     "pantalla": "SI NO TE LO DIERON…",
+     "visual": "Lista con 4 casillas vacías."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "4 cosas que tu empresa debe darte con calor.",
+     "pantalla": "4 COSAS OBLIGATORIAS",
+     "visual": "Números 1-4 cayendo."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Multas de 3 a 60 UTM por no cumplir esto.",
+     "pantalla": "MULTA 3–60 UTM",
+     "visual": "Cifra grande en rojo."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Te pasaron bloqueador este verano?",
+     "pantalla": "¿TE PASARON BLOQUEADOR?",
+     "visual": "Tubo de bloqueador, mano vacía."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Lo que nadie te cuenta del calor en la pega.",
+     "pantalla": "LO QUE NADIE TE DICE",
+     "visual": "Cortina que se abre."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.1,
+     "voz": "Si tu jefe no te dio esto, no te está cumpliendo.",
+     "texto": "SI NO TE LO DIERON…",
+     "sub": "no te están cumpliendo",
+     "icono": "cruz",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.1
+    },
+    {
+     "dur": 3.1,
+     "voz": "Con calor extremo, protegerte es obligación, no favor.",
+     "texto": "ES OBLIGACIÓN, NO FAVOR",
+     "sub": "",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 4.1,
+     "t1": 7.2
+    },
+    {
+     "dur": 3.4,
+     "voz": "Uno: bloqueador, factor 30 o más. En construcción, 50.",
+     "texto": "1 · BLOQUEADOR FPS 30+",
+     "sub": "50+ en construcción y agricultura",
+     "icono": "sol",
+     "anim": "pl",
+     "fondo": "n",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "bloqueador FPS 50+ (catálogo)",
+       "archivo": "02-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 7.2,
+     "t1": 10.6
+    },
+    {
+     "dur": 2.2,
+     "voz": "Dos: lentes con filtro UV.",
+     "texto": "2 · LENTES CON FILTRO UV",
+     "sub": "",
+     "icono": "check",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "lente de seguridad Spy Flex Plus (catálogo)",
+       "archivo": "02-04-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 10.6,
+     "t1": 12.8
+    },
+    {
+     "dur": 2.7,
+     "voz": "Tres: legionario que cubra nuca y cuello.",
+     "texto": "3 · LEGIONARIO",
+     "sub": "nuca y cuello cubiertos",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco con legionario / jockey legionario (catálogo)",
+       "archivo": "02-05-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 5,
+     "t0": 12.8,
+     "t1": 15.5
+    },
+    {
+     "dur": 2.4,
+     "voz": "Cuatro: agua fresca, sombra y pausas.",
+     "texto": "4 · AGUA FRESCA, SOMBRA Y PAUSAS",
+     "sub": "",
+     "icono": "gota",
+     "anim": "zo",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 6,
+     "t0": 15.5,
+     "t1": 17.9
+    },
+    {
+     "dur": 3.4,
+     "voz": "Si no cumplen: multa de 3 a 60 UTM.",
+     "texto": "MULTA: 3 A 60 UTM",
+     "sub": "según tamaño de empresa · Fuente: DT [VERIFICAR vigencia]",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 7,
+     "t0": 17.9,
+     "t1": 21.3
+    },
+    {
+     "dur": 3.1,
+     "voz": "Mándaselo a tu jefe. La manada se cuida.",
+     "texto": "MÁNDASELO A TU JEFE",
+     "sub": "wolfpatrol.cl · equipamos cuadrillas",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 8,
+     "t0": 21.3,
+     "t1": 24.4
+    }
+   ],
+   "caption": "Con calor extremo, esto lo debe entregar tu empresa. ☀️ Si te falta algo, mándaselo a tu jefe. 🐺\nFuente: Dirección del Trabajo [VERIFICAR vigencia y montos antes de publicar].",
+   "hashtags": "#calorextremo #derechoslaborales #seguridadlaboral #EPP #WolfPatrol",
+   "portada": "SI NO TE LO DIERON…",
+   "variante": "Ángulo B: formato 'tick de lista' con casillas que se marcan en rojo (falta) o verde (cumple).",
+   "verificar": [
+    "Montos de multa 3-60 UTM y art. 184 Código del Trabajo (viene de tu reel y de la DT).",
+    "FPS 30+/50+, pausas cada 45 min: confirmar contra la norma vigente."
+   ],
+   "duracion": 24.4,
+   "palabras": 63,
+   "ritmo": 2.58
+  },
+  {
+   "num": 3,
+   "slug": "checklist-jefe-de-cuadrilla-calor",
+   "tema": "Checklist del jefe de cuadrilla antes de partir con calor",
+   "serie": "Calor en faena",
+   "objetivo": "Guardados (saves)",
+   "cta": "Guárdalo.",
+   "urgencia": "Hacerlo YA (calor).",
+   "hooks": [
+    {
+     "tipo": "Visual / acción",
+     "verbal": "Antes de partir, el jefe de cuadrilla mira 4 cosas.",
+     "pantalla": "4 COSAS ANTES DE PARTIR",
+     "visual": "Cuatro casillas, una se marca cada 2 s."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "El error que parte la jornada mal: no revisar el agua.",
+     "pantalla": "ERROR Nº1 EN VERANO",
+     "visual": "Bidón vacío."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Tu cuadrilla parte sin revisar esto?",
+     "pantalla": "¿PARTEN SIN REVISAR?",
+     "visual": "Camioneta saliendo."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "4 chequeos de 1 minuto contra el calor.",
+     "pantalla": "4 CHEQUEOS · 1 MINUTO",
+     "visual": "Cronómetro 0:60."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "No es el calor: es partir sin plan.",
+     "pantalla": "SIN PLAN, SIN PEGA SEGURA",
+     "visual": "Corte seco."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.4,
+     "voz": "Antes de partir con calor, el jefe de cuadrilla revisa cuatro cosas.",
+     "texto": "4 COSAS ANTES DE PARTIR",
+     "sub": "",
+     "icono": "reloj",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "cuadrilla reunida antes del turno (o catálogo)",
+       "archivo": "03-01-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.4
+    },
+    {
+     "dur": 3.4,
+     "voz": "Uno: agua fresca para todos, no solo para él.",
+     "texto": "1 · AGUA FRESCA PARA TODOS",
+     "sub": "",
+     "icono": "gota",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 2,
+     "t0": 4.4,
+     "t1": 7.8
+    },
+    {
+     "dur": 2.7,
+     "voz": "Dos: sombra armada donde van a descansar.",
+     "texto": "2 · SOMBRA LISTA",
+     "sub": "toldo, techo o árbol",
+     "icono": "sol",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 7.8,
+     "t1": 10.5
+    },
+    {
+     "dur": 2.7,
+     "voz": "Tres: pausas y las tareas pesadas, repartidas.",
+     "texto": "3 · PAUSAS Y ROTACIÓN",
+     "sub": "tareas pesadas repartidas",
+     "icono": "reloj",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.5,
+     "t1": 13.2
+    },
+    {
+     "dur": 3.4,
+     "voz": "Cuatro: nadie trabaja solo y todos conocen las señales.",
+     "texto": "4 · NADIE SOLO",
+     "sub": "todos saben las señales de alerta",
+     "icono": "alerta",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 13.2,
+     "t1": 16.6
+    },
+    {
+     "dur": 3.4,
+     "voz": "Un minuto de chequeo evita un día de urgencia.",
+     "texto": "1 MINUTO EVITA UNA URGENCIA",
+     "sub": "",
+     "icono": "check",
+     "anim": "punch",
+     "fondo": "v",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 6,
+     "t0": 16.6,
+     "t1": 20.0
+    },
+    {
+     "dur": 3.4,
+     "voz": "Guárdalo para tu próxima salida. La manada se cuida.",
+     "texto": "GUÁRDALO",
+     "sub": "para tu próxima salida",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 20.0,
+     "t1": 23.4
+    }
+   ],
+   "caption": "4 chequeos de 1 minuto antes de partir con calor. ☀️🐺 Guárdalo para tu próxima salida.",
+   "hashtags": "#calorextremo #jefedecuadrilla #prevencionderiesgos #faena #WolfPatrol",
+   "portada": "4 COSAS ANTES DE PARTIR",
+   "variante": "Ángulo B: el jefe 'desde su camioneta' hablando a cámara, checklist superpuesta.",
+   "verificar": [
+    "Contrastar con el protocolo de la CChC de altas temperaturas si quieres citarlo."
+   ],
+   "duracion": 23.4,
+   "palabras": 62,
+   "ritmo": 2.65
+  },
+  {
+   "num": 4,
+   "slug": "probamos-casco-vs-perno",
+   "tema": "Probamos: casco contra perno (con Sandi)",
+   "serie": "Probamos",
+   "objetivo": "Seguidores (la serie se sigue)",
+   "cta": "Síguenos para ver más pruebas.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(perno cae) ¿Qué le pasa a Sandi sin casco?",
+     "pantalla": "SANDI SIN CASCO",
+     "visual": "Segundo 0: perno cayendo hacia Sandi en cámara lenta."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Soltamos un perno desde el andamio. Mira el final.",
+     "pantalla": "MIRA EL FINAL",
+     "visual": "Perno colgando de la mano."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Mismo perno, misma altura. Dos finales.",
+     "pantalla": "MISMO PERNO, 2 FINALES",
+     "visual": "Pantalla dividida."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Seguro que no necesitas el casco para 'una cosita rápida'?",
+     "pantalla": "¿SOLO UN MOMENTO?",
+     "visual": "Sandi sin casco."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Sacarte el casco 'un ratito' es el error más caro.",
+     "pantalla": "NO TE LO SAQUES",
+     "visual": "Mano quitando el casco."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.8,
+     "voz": "¿Qué le pasa a Sandi si cae un perno y no tiene casco?",
+     "texto": "SANDI SIN CASCO",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "perno cayendo sobre sandía SIN casco, cámara lenta",
+       "archivo": "04-01-1-clip"
+      },
+      {
+       "tipo": "foto",
+       "desc": "Sandi sin casco (plano medio)",
+       "archivo": "04-01-2-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.8
+    },
+    {
+     "dur": 2.4,
+     "voz": "Mira.",
+     "texto": "MIRA",
+     "sub": "",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "impacto del perno en la sandía sin casco",
+       "archivo": "04-02-1-clip"
+      }
+     ],
+     "sfx": "impacto",
+     "n": 2,
+     "t0": 4.8,
+     "t1": 7.2
+    },
+    {
+     "dur": 2.2,
+     "voz": "Ahora, Sandi con casco.",
+     "texto": "AHORA, CON CASCO",
+     "sub": "mismo perno · misma altura",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "Sandi con casco certificado",
+       "archivo": "04-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 7.2,
+     "t1": 9.4
+    },
+    {
+     "dur": 2.7,
+     "voz": "El casco absorbe y reparte el golpe.",
+     "texto": "EL CASCO REPARTE EL GOLPE",
+     "sub": "",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "impacto del perno sobre Sandi con casco",
+       "archivo": "04-04-1-clip"
+      }
+     ],
+     "sfx": "impacto",
+     "n": 4,
+     "t0": 9.4,
+     "t1": 12.1
+    },
+    {
+     "dur": 4.1,
+     "voz": "Y si el casco ya tiene grietas, ya no protege igual.",
+     "texto": "¿CON GRIETAS? YA NO PROTEGE IGUAL",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco con grieta (primer plano)",
+       "archivo": "04-05-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 12.1,
+     "t1": 16.2
+    },
+    {
+     "dur": 2.7,
+     "voz": "Prueba controlada. No lo repitas con personas.",
+     "texto": "PRUEBA CONTROLADA",
+     "sub": "no la repitas con personas",
+     "icono": "alerta",
+     "anim": "fix",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "",
+     "n": 6,
+     "t0": 16.2,
+     "t1": 18.9
+    },
+    {
+     "dur": 3.4,
+     "voz": "Seguimos probando EPP con Sandi. Síguenos para no perdértelo.",
+     "texto": "SEGUIMOS PROBANDO",
+     "sub": "Síguenos · La manada se cuida",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 18.9,
+     "t1": 22.3
+    }
+   ],
+   "caption": "Mismo perno, misma altura. Sandi sin casco vs. con casco. 🍉⛑️ Seguimos probando EPP con Sandi: síguenos para no perdértelo. 🐺\nPrueba controlada, no la repitas con personas.",
+   "hashtags": "#probamos #casco #EPP #seguridadlaboral #WolfPatrol",
+   "portada": "SANDI SIN CASCO",
+   "variante": "Ángulo B: arrancar con el resultado ya hecho (sandía rota) y retroceder 'cómo llegamos acá'.",
+   "verificar": [
+    "Filmar la prueba con supervisión. Requiere clips reales (perno + sandía, con y sin casco)."
+   ],
+   "duracion": 22.3,
+   "palabras": 52,
+   "ritmo": 2.33
+  },
+  {
+   "num": 5,
+   "slug": "cuando-se-cambia-un-casco",
+   "tema": "¿Cuándo se cambia un casco?",
+   "serie": "Revisa tu EPP",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Mándaselo al que usa el casco hace años.",
+   "urgencia": "Cualquier fecha (es variante de tu reel top: 1.207 vistas).",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Tu casco aguanta un golpe más?",
+     "pantalla": "¿AGUANTA UN GOLPE MÁS?",
+     "visual": "Casco girando en mano."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "El error de usar el mismo casco 'hasta que se rompa'.",
+     "pantalla": "NO ESPERES QUE SE ROMPA",
+     "visual": "Casco con grieta."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "4 señales de que tu casco ya no sirve.",
+     "pantalla": "4 SEÑALES",
+     "visual": "Cuatro marcas apareciendo."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "Que se vea bien no significa que proteja.",
+     "pantalla": "SE VE BIEN ≠ PROTEGE",
+     "visual": "Casco impecable con signo ≠."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Tu casco tiene una fecha grabada. ¿La has visto?",
+     "pantalla": "LA FECHA DE TU CASCO",
+     "visual": "Dedo señalando la fecha interior."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 2.4,
+     "voz": "¿Tu casco aguanta un golpe más?",
+     "texto": "¿AGUANTA UN GOLPE MÁS?",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco en mano, fondo faena",
+       "archivo": "05-01-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 2.4
+    },
+    {
+     "dur": 2.4,
+     "voz": "Cámbialo si tiene grietas.",
+     "texto": "1 · GRIETAS",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco con grieta (primer plano)",
+       "archivo": "05-02-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 2.4,
+     "t1": 4.8
+    },
+    {
+     "dur": 2.4,
+     "voz": "Cámbialo si los bordes están rotos.",
+     "texto": "2 · BORDES ROTOS",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "borde del casco astillado",
+       "archivo": "05-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 4.8,
+     "t1": 7.2
+    },
+    {
+     "dur": 3.4,
+     "voz": "Cámbialo si las correas están gastadas o no ajustan.",
+     "texto": "3 · CORREAS GASTADAS",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pr",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "arnés interior del casco gastado",
+       "archivo": "05-04-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 7.2,
+     "t1": 10.6
+    },
+    {
+     "dur": 4.1,
+     "voz": "Y si recibió un golpe fuerte, cámbialo aunque se vea bien.",
+     "texto": "4 · GOLPE FUERTE",
+     "sub": "aunque se vea bien",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 10.6,
+     "t1": 14.7
+    },
+    {
+     "dur": 4.8,
+     "voz": "Mira la fecha de fabricación grabada y el plazo que indica el fabricante.",
+     "texto": "REVISA LA FECHA",
+     "sub": "de fabricación · plazo del fabricante",
+     "icono": "reloj",
+     "anim": "zo",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "fecha grabada en el interior del casco",
+       "archivo": "05-06-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 14.7,
+     "t1": 19.5
+    },
+    {
+     "dur": 3.4,
+     "voz": "Mándaselo al que usa el mismo casco hace años.",
+     "texto": "MÁNDASELO AL DEL CASCO VIEJO",
+     "sub": "La manada se cuida · wolfpatrol.cl",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 19.5,
+     "t1": 22.9
+    }
+   ],
+   "caption": "¿Tu casco aguanta un golpe más? Revísalo antes de cada turno. ⛑️ Mándaselo al compañero que usa el mismo hace años. 🐺",
+   "hashtags": "#casco #EPP #seguridadlaboral #prevencionderiesgos #WolfPatrol",
+   "portada": "¿AGUANTA OTRO GOLPE?",
+   "variante": "Ángulo B: 'test de 10 segundos' con cronómetro en pantalla.",
+   "verificar": [
+    "Plazo de vida útil: depende del fabricante y modelo; no dar un número sin confirmarlo con la ficha del producto."
+   ],
+   "duracion": 22.9,
+   "palabras": 58,
+   "ritmo": 2.53
+  },
+  {
+   "num": 6,
+   "slug": "pov-primer-dia-epp-prestado",
+   "tema": "POV: tu primer día en faena con EPP prestado",
+   "serie": "POV faena",
+   "objetivo": "Comentarios + compartidos",
+   "cta": "Cuéntanos cuál te tocó a ti en comentarios.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Visual / acción",
+     "verbal": "POV: tu primer día y te pasan el EPP del turno anterior.",
+     "pantalla": "POV: EPP PRESTADO",
+     "visual": "Cámara subjetiva recibiendo el casco."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Te tocó casco sudado y lentes rayados?",
+     "pantalla": "¿CASCO SUDADO Y LENTES RAYADOS?",
+     "visual": "Lentes con rayas, primer plano."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "4 cosas que te pasan el primer día.",
+     "pantalla": "4 COSAS DEL PRIMER DÍA",
+     "visual": "Cuatro objetos sobre una mesa."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Lo que nadie te dice de tu primer día en faena.",
+     "pantalla": "TU PRIMER DÍA",
+     "visual": "Portón abriéndose."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "El EPP 'es lo que hay' no es un EPP.",
+     "pantalla": "'ES LO QUE HAY' NO SIRVE",
+     "visual": "Mano devolviendo un guante roto."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.8,
+     "voz": "POV: es tu primer día y te pasan el equipo del turno anterior.",
+     "texto": "POV: PRIMER DÍA",
+     "sub": "te pasan el EPP del turno anterior",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "cámara subjetiva recibiendo EPP usado",
+       "archivo": "06-01-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.8
+    },
+    {
+     "dur": 2.2,
+     "voz": "El casco, todavía sudado.",
+     "texto": "EL CASCO… SUDADO",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco sucio/usado",
+       "archivo": "06-02-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 4.8,
+     "t1": 7.0
+    },
+    {
+     "dur": 2.2,
+     "voz": "Los lentes, rayados.",
+     "texto": "LOS LENTES… RAYADOS",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "lentes rayados primer plano",
+       "archivo": "06-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 7.0,
+     "t1": 9.2
+    },
+    {
+     "dur": 2.2,
+     "voz": "Los guantes, rotos.",
+     "texto": "LOS GUANTES… ROTOS",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "guantes con roto",
+       "archivo": "06-04-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 9.2,
+     "t1": 11.4
+    },
+    {
+     "dur": 3.7,
+     "voz": "Y los zapatos, talla 40 porque es lo que hay.",
+     "texto": "ZAPATOS TALLA 40 «LO QUE HAY»",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "zapatos grandes en pies",
+       "archivo": "06-05-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 11.4,
+     "t1": 15.1
+    },
+    {
+     "dur": 4.8,
+     "voz": "Tu equipo tiene que ser tuyo, estar en buen estado y calzar bien.",
+     "texto": "TU EPP: TUYO, BUENO Y QUE CALCE",
+     "sub": "",
+     "icono": "check",
+     "anim": "punch",
+     "fondo": "v",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 15.1,
+     "t1": 19.9
+    },
+    {
+     "dur": 3.7,
+     "voz": "Cuéntanos cuál te tocó a ti. La manada se cuida.",
+     "texto": "¿CUÁL TE TOCÓ A TI?",
+     "sub": "Cuéntalo en comentarios · Historia ilustrativa",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 19.9,
+     "t1": 23.6
+    }
+   ],
+   "caption": "¿Cuál te tocó a ti? 🐺 Cuéntalo en los comentarios. Historia ilustrativa.",
+   "hashtags": "#POV #faena #EPP #seguridadlaboral #WolfPatrol",
+   "portada": "POV: EPP PRESTADO",
+   "variante": "Ángulo B: versión humor con un actor que reacciona a cada objeto.",
+   "verificar": [
+    "Es una escena actuada: mantener la leyenda 'Historia ilustrativa'."
+   ],
+   "duracion": 23.6,
+   "palabras": 56,
+   "ritmo": 2.37
+  },
+  {
+   "num": 7,
+   "slug": "el-companero-que-se-saca-todo",
+   "tema": "El compañero que se saca los tapones, la máscara y los lentes",
+   "serie": "El compañero",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Mándaselo al compañero que lo hace.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Hay uno en tu cuadrilla que se saca todo 'un ratito'?",
+     "pantalla": "EL QUE SE SACA TODO",
+     "visual": "Mano quitando tapones."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Ese 'ratito' sin protección es el que te pasa la cuenta.",
+     "pantalla": "ESE RATITO TE LA COBRA",
+     "visual": "Cronómetro de 1 s."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "3 cosas que se sacan 'solo un segundo'.",
+     "pantalla": "3 COSAS «UN SEGUNDO»",
+     "visual": "Tres iconos."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "El zumbido en el oído no avisa.",
+     "pantalla": "EL ZUMBIDO NO AVISA",
+     "visual": "Onda de sonido."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "Si te lo sacas para conversar, ya no lo usas.",
+     "pantalla": "SIN EPP NO HAY EPP",
+     "visual": "Corte seco."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.1,
+     "voz": "¿Hay uno en tu cuadrilla que se saca todo «un ratito»?",
+     "texto": "EL QUE SE SACA TODO",
+     "sub": "«solo un ratito»",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "compañero sacándose los tapones (actuado)",
+       "archivo": "07-01-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.1
+    },
+    {
+     "dur": 2.2,
+     "voz": "Se saca los tapones.",
+     "texto": "SE SACA LOS TAPONES",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "tapones de oído en mano",
+       "archivo": "07-02-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 4.1,
+     "t1": 6.3
+    },
+    {
+     "dur": 2.2,
+     "voz": "Se baja la máscara.",
+     "texto": "SE BAJA LA MÁSCARA",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "respirador full face bajado al cuello",
+       "archivo": "07-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 6.3,
+     "t1": 8.5
+    },
+    {
+     "dur": 2.4,
+     "voz": "Se saca los lentes para medir.",
+     "texto": "SE SACA LOS LENTES",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "lentes en la frente",
+       "archivo": "07-04-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 8.5,
+     "t1": 10.9
+    },
+    {
+     "dur": 2.8,
+     "voz": "Ese ratito se paga: oído, pulmones, ojos.",
+     "texto": "ESE RATITO SE PAGA",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 10.9,
+     "t1": 13.7
+    },
+    {
+     "dur": 3.7,
+     "voz": "Pausa, aléjate del ruido o del polvo, y ahí hablas.",
+     "texto": "PAUSA, ALÉJATE Y ENTONCES HABLAS",
+     "sub": "",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "v",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 13.7,
+     "t1": 17.4
+    },
+    {
+     "dur": 3.7,
+     "voz": "Mándaselo al compañero que lo hace. La manada se cuida.",
+     "texto": "MÁNDASELO A ESE COMPAÑERO",
+     "sub": "Historia ilustrativa",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 17.4,
+     "t1": 21.1
+    }
+   ],
+   "caption": "Hay uno en cada cuadrilla. 🐺 Mándaselo al compañero que se saca todo «un ratito». Historia ilustrativa.",
+   "hashtags": "#seguridadlaboral #EPP #faena #proteccionauditiva #WolfPatrol",
+   "portada": "EL QUE SE SACA TODO",
+   "variante": "Ángulo B: versión de un solo plano largo con el 'compañero' mirando a cámara.",
+   "verificar": [],
+   "duracion": 21.1,
+   "palabras": 52,
+   "ritmo": 2.46
+  },
+  {
+   "num": 8,
+   "slug": "5-epp-mal-puestos",
+   "tema": "5 EPP mal puestos",
+   "serie": "Revisa tu EPP",
+   "objetivo": "Guardados (saves)",
+   "cta": "Guárdalo y revisa el tuyo.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Error común",
+     "verbal": "El error que arruina tu EPP: ponértelo mal.",
+     "pantalla": "5 EPP MAL PUESTOS",
+     "visual": "Cinco tarjetas con ✗."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Tus tapones zumban? Están mal puestos.",
+     "pantalla": "¿TUS TAPONES ZUMBAN?",
+     "visual": "Tapón en dedos."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "5 EPP que casi todos usan mal.",
+     "pantalla": "5 USADOS MAL",
+     "visual": "Cinco números."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "Tener EPP no es estar protegido.",
+     "pantalla": "TENER ≠ ESTAR PROTEGIDO",
+     "visual": "Casco puesto al revés."
+    },
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(gesto) Lentes en la frente. Casco ladeado. Arnés flojo.",
+     "pantalla": "¿VES EL ERROR?",
+     "visual": "Foto con 3 errores."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.4,
+     "voz": "Tener EPP no es estar protegido. Cinco que casi todos usan mal.",
+     "texto": "5 EPP MAL PUESTOS",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "collage de 5 EPP",
+       "archivo": "08-01-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.4
+    },
+    {
+     "dur": 3.1,
+     "voz": "Uno: tapones a medias. Si zumban, no sellan.",
+     "texto": "1 · TAPONES A MEDIAS",
+     "sub": "si zumban, no sellan",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "tapón mal puesto vs bien puesto",
+       "archivo": "08-02-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 2,
+     "t0": 4.4,
+     "t1": 7.5
+    },
+    {
+     "dur": 3.1,
+     "voz": "Dos: lentes en la frente. Ahí no protegen.",
+     "texto": "2 · LENTES EN LA FRENTE",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "lentes en la frente",
+       "archivo": "08-03-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 7.5,
+     "t1": 10.6
+    },
+    {
+     "dur": 3.1,
+     "voz": "Tres: casco ladeado o con la correa suelta.",
+     "texto": "3 · CASCO LADEADO",
+     "sub": "correa suelta",
+     "icono": "cruz",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco ladeado",
+       "archivo": "08-04-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.6,
+     "t1": 13.7
+    },
+    {
+     "dur": 3.4,
+     "voz": "Cuatro: arnés flojo. Un arnés flojo no sujeta bien.",
+     "texto": "4 · ARNÉS FLOJO",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "arnés flojo en torso",
+       "archivo": "08-05-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 13.7,
+     "t1": 17.1
+    },
+    {
+     "dur": 2.4,
+     "voz": "Cinco: guante equivocado para el riesgo.",
+     "texto": "5 · GUANTE EQUIVOCADO",
+     "sub": "para el riesgo del trabajo",
+     "icono": "cruz",
+     "anim": "zo",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "guante de tela en trabajo de corte",
+       "archivo": "08-06-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 17.1,
+     "t1": 19.5
+    },
+    {
+     "dur": 3.1,
+     "voz": "Guárdalo y revisa el tuyo antes de partir.",
+     "texto": "GUÁRDALO Y REVISA EL TUYO",
+     "sub": "La manada se cuida",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 19.5,
+     "t1": 22.6
+    }
+   ],
+   "caption": "¿Cuál de los 5 estás usando mal? 🐺 Guárdalo y revísalo antes del próximo turno.",
+   "hashtags": "#EPP #seguridadlaboral #prevencionderiesgos #faena #WolfPatrol",
+   "portada": "5 EPP MAL PUESTOS",
+   "variante": "Ángulo B: cada error con un 'antes (mal) / después (bien)' lado a lado.",
+   "verificar": [
+    "Los pasos exactos de ajuste dependen del modelo: usar la ficha del fabricante."
+   ],
+   "duracion": 22.6,
+   "palabras": 59,
+   "ritmo": 2.61
+  },
+  {
+   "num": 9,
+   "slug": "encuentra-los-3-errores",
+   "tema": "Encuentra los 3 errores en esta foto de faena",
+   "serie": "Encuentra el error",
+   "objetivo": "Comentarios (comments)",
+   "cta": "Responde cuántos viste en comentarios.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(foto fija + cuenta atrás) Tienes 5 segundos.",
+     "pantalla": "5 SEGUNDOS",
+     "visual": "Foto con cuenta atrás."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Cuántos errores ves en esta foto?",
+     "pantalla": "¿CUÁNTOS ERRORES VES?",
+     "visual": "Foto de faena."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Hay 3 errores escondidos. ¿Los encuentras todos?",
+     "pantalla": "HAY 3 ERRORES",
+     "visual": "Foto con tres círculos ocultos."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "Parece una faena normal. No lo es.",
+     "pantalla": "PARECE NORMAL…",
+     "visual": "Foto en zoom lento."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "El tercer error es el más peligroso.",
+     "pantalla": "EL TERCERO ES EL PEOR",
+     "visual": "Zoom a un detalle."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.1,
+     "voz": "¿Cuántos errores de seguridad ves en esta foto? Tienes cinco segundos.",
+     "texto": "¿CUÁNTOS ERRORES VES?",
+     "sub": "tienes 5 segundos",
+     "icono": "reloj",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "escena de faena montada con 3 errores (lentes en la frente, arnés flojo, sin guantes)",
+       "archivo": "09-01-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.1
+    },
+    {
+     "dur": 5.0,
+     "voz": "Tres, dos, uno…",
+     "texto": "5 · 4 · 3 · 2 · 1",
+     "sub": "",
+     "icono": "reloj",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "la misma foto con cuenta atrás",
+       "archivo": "09-02-1-foto"
+      }
+     ],
+     "sfx": "tictac",
+     "n": 2,
+     "t0": 4.1,
+     "t1": 9.1
+    },
+    {
+     "dur": 2.4,
+     "voz": "Error uno: lentes en la frente.",
+     "texto": "1 · LENTES EN LA FRENTE",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "detalle de lentes en la frente (círculo rojo)",
+       "archivo": "09-03-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 3,
+     "t0": 9.1,
+     "t1": 11.5
+    },
+    {
+     "dur": 2.4,
+     "voz": "Error dos: arnés flojo.",
+     "texto": "2 · ARNÉS FLOJO",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "detalle del arnés (círculo rojo)",
+       "archivo": "09-04-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 4,
+     "t0": 11.5,
+     "t1": 13.9
+    },
+    {
+     "dur": 2.4,
+     "voz": "Error tres: la mano sin guante.",
+     "texto": "3 · SIN GUANTES",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pr",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "detalle de la mano (círculo rojo)",
+       "archivo": "09-05-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 13.9,
+     "t1": 16.3
+    },
+    {
+     "dur": 3.4,
+     "voz": "¿Viste los tres? Dime cuántos encontraste en los comentarios.",
+     "texto": "¿CUÁNTOS VISTE?",
+     "sub": "Respóndelo en comentarios · La manada se cuida",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 16.3,
+     "t1": 19.7
+    }
+   ],
+   "caption": "¿Cuántos errores viste? 👀 Responde con un número en los comentarios. 🐺",
+   "hashtags": "#encuentraelerror #seguridadlaboral #EPP #faena #WolfPatrol",
+   "portada": "¿CUÁNTOS ERRORES VES?",
+   "variante": "Ángulo B: dos fotos lado a lado, solo una está bien.",
+   "verificar": [
+    "Necesitas una foto montada con 3 errores visibles."
+   ],
+   "duracion": 19.7,
+   "palabras": 39,
+   "ritmo": 1.98
+  },
+  {
+   "num": 10,
+   "slug": "mito-o-verdad-epp",
+   "tema": "Mito o verdad: EPP",
+   "serie": "Mito o verdad",
+   "objetivo": "Seguidores (serie)",
+   "cta": "Síguenos para más mitos.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Contradicción",
+     "verbal": "«Si no duele, no daña.» MITO.",
+     "pantalla": "MITO O VERDAD",
+     "visual": "Sello MITO rojo."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Tus lentes de sol sirven como lentes de seguridad?",
+     "pantalla": "¿LENTES DE SOL = SEGURIDAD?",
+     "visual": "Lentes de sol en mano."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "3 mitos de seguridad que todavía creen en faena.",
+     "pantalla": "3 MITOS",
+     "visual": "Tres sellos."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Lo del casco golpeado que 'se ve bien'… ¿verdad?",
+     "pantalla": "¿VERDAD O MITO?",
+     "visual": "Casco intacto."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Creer estos 3 mitos te deja sin protección.",
+     "pantalla": "3 MITOS PELIGROSOS",
+     "visual": "Tres cruces."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 2.7,
+     "voz": "Mito o verdad: tres mitos de seguridad.",
+     "texto": "MITO O VERDAD",
+     "sub": "3 mitos de faena",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 2.7
+    },
+    {
+     "dur": 3.1,
+     "voz": "Uno: «Si el ruido no duele, no daña.»",
+     "texto": "«SI NO DUELE, NO DAÑA»",
+     "sub": "el ruido",
+     "icono": "reloj",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 2.7,
+     "t1": 5.8
+    },
+    {
+     "dur": 2.7,
+     "voz": "Mito. El oído se daña sin dolor.",
+     "texto": "MITO",
+     "sub": "el oído se daña sin dolor",
+     "icono": "cruz",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 3,
+     "t0": 5.8,
+     "t1": 8.5
+    },
+    {
+     "dur": 3.7,
+     "voz": "Dos: «Mis lentes de sol sirven como lentes de seguridad.»",
+     "texto": "«LENTES DE SOL = SEGURIDAD»",
+     "sub": "",
+     "icono": "sol",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "lentes de sol vs lentes de seguridad",
+       "archivo": "10-04-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 8.5,
+     "t1": 12.2
+    },
+    {
+     "dur": 2.7,
+     "voz": "Mito. No están hechos para soportar impactos.",
+     "texto": "MITO",
+     "sub": "no están hechos para impactos",
+     "icono": "cruz",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 12.2,
+     "t1": 14.9
+    },
+    {
+     "dur": 3.4,
+     "voz": "Tres: «Mi casco se ve bien, lo sigo usando.»",
+     "texto": "«SE VE BIEN, LO SIGO USANDO»",
+     "sub": "casco tras golpe fuerte",
+     "icono": "alerta",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "casco intacto con golpe previo",
+       "archivo": "10-06-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 6,
+     "t0": 14.9,
+     "t1": 18.3
+    },
+    {
+     "dur": 3.4,
+     "voz": "Mito. Se cambia aunque no se vea el daño.",
+     "texto": "MITO",
+     "sub": "se cambia aunque no se vea",
+     "icono": "cruz",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 7,
+     "t0": 18.3,
+     "t1": 21.7
+    },
+    {
+     "dur": 3.1,
+     "voz": "Síguenos para más mitos. La manada se cuida.",
+     "texto": "SÍGUENOS: MÁS MITOS",
+     "sub": "",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 8,
+     "t0": 21.7,
+     "t1": 24.8
+    }
+   ],
+   "caption": "3 mitos que todavía se creen en faena. 🐺 Síguenos para más «mito o verdad».",
+   "hashtags": "#mitoOverdad #EPP #seguridadlaboral #faena #WolfPatrol",
+   "portada": "MITO O VERDAD",
+   "variante": "Ángulo B: una sola pregunta por reel (formato 'Mito del día').",
+   "verificar": [
+    "Las 3 respuestas son criterio general de seguridad; confirmar con tu prevencionista si vas a citarlas como norma."
+   ],
+   "duracion": 24.8,
+   "palabras": 65,
+   "ritmo": 2.62
+  },
+  {
+   "num": 11,
+   "slug": "silice-el-polvo-que-no-ves",
+   "tema": "Sílice: el polvo que no ves",
+   "serie": "Salud en faena",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Mándaselo al que corta sin máscara.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Curiosidad",
+     "verbal": "El polvo que más daña es el que no ves.",
+     "pantalla": "EL POLVO QUE NO VES",
+     "visual": "Rayo de luz con polvo."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "La silicosis no tiene cura.",
+     "pantalla": "SIN CURA",
+     "visual": "Pantalla negra, texto blanco."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Cortas hormigón o cerámica sin respirador?",
+     "pantalla": "¿CORTAS SIN RESPIRADOR?",
+     "visual": "Amoladora cortando."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Barrer en seco te hace respirar lo que ya había caído.",
+     "pantalla": "NO BARRAS EN SECO",
+     "visual": "Escoba levantando polvo."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "3 trabajos que sueltan sílice sin avisar.",
+     "pantalla": "3 TRABAJOS CON SÍLICE",
+     "visual": "Tres iconos."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.4,
+     "voz": "El polvo que más daña es el que no ves ni sientes.",
+     "texto": "EL POLVO QUE NO VES",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "rayo de luz con polvo / corte de hormigón",
+       "archivo": "11-01-1-clip"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.4
+    },
+    {
+     "dur": 3.4,
+     "voz": "Cortar hormigón, cerámica o piedra suelta polvo de sílice.",
+     "texto": "HORMIGÓN · CERÁMICA · PIEDRA",
+     "sub": "sueltan sílice",
+     "icono": "alerta",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "corte de hormigón con amoladora",
+       "archivo": "11-02-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 4.4,
+     "t1": 7.8
+    },
+    {
+     "dur": 2.4,
+     "voz": "La silicosis no tiene cura.",
+     "texto": "LA SILICOSIS NO TIENE CURA",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 3,
+     "t0": 7.8,
+     "t1": 10.2
+    },
+    {
+     "dur": 4.8,
+     "voz": "Usa respirador con el filtro correcto y que selle bien en la cara.",
+     "texto": "RESPIRADOR + FILTRO CORRECTO",
+     "sub": "que selle en la cara",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "v",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "respirador full face / media máscara con filtro (catálogo)",
+       "archivo": "11-04-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.2,
+     "t1": 15.0
+    },
+    {
+     "dur": 2.7,
+     "voz": "Y no te lo bajes para hablar.",
+     "texto": "NO TE LO BAJES PARA HABLAR",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 5,
+     "t0": 15.0,
+     "t1": 17.7
+    },
+    {
+     "dur": 3.7,
+     "voz": "Mándaselo al que corta sin máscara. La manada se cuida.",
+     "texto": "MÁNDASELO AL QUE CORTA SIN MÁSCARA",
+     "sub": "Historia ilustrativa",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 17.7,
+     "t1": 21.4
+    }
+   ],
+   "caption": "El polvo de sílice no se ve, no se siente… y la silicosis no tiene cura. 😷 Mándaselo al que corta sin máscara. 🐺",
+   "hashtags": "#silicosis #proteccionrespiratoria #EPP #construccion #WolfPatrol",
+   "portada": "EL POLVO QUE NO VES",
+   "variante": "Ángulo B: abrir con 'cámara lenta' del polvo en un rayo de luz.",
+   "verificar": [
+    "Dato 'silicosis sin cura' viene de tu reel anterior; confirmar fuente."
+   ],
+   "duracion": 21.4,
+   "palabras": 56,
+   "ritmo": 2.62
+  },
+  {
+   "num": 12,
+   "slug": "primer-dia-ella-zapatos-talla-40",
+   "tema": "Historia: el primer día de ella con zapatos talla 40",
+   "serie": "Historias de faena",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Etiqueta a la compañera que necesita esto.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Te pasaron zapatos talla 40 «porque es lo que hay»?",
+     "pantalla": "TALLA 40 «LO QUE HAY»",
+     "visual": "Pies pequeños en zapato grande."
+    },
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(cámara a los pies) Un paso. Se le sale el zapato.",
+     "pantalla": "UN PASO…",
+     "visual": "Zapato que se sale."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "El EPP no puede ser unisex si no calza.",
+     "pantalla": "EL EPP TIENE QUE CALZAR",
+     "visual": "Texto sobre zapato."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Lo que le pasó en su primera semana en faena.",
+     "pantalla": "SU PRIMERA SEMANA",
+     "visual": "Reloj de pared."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Ampollas, tropiezos y 3 días a medias.",
+     "pantalla": "ASÍ TERMINÓ SU SEMANA",
+     "visual": "Pie con parche."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 2.7,
+     "voz": "Primer día: le pasan zapatos talla 40.",
+     "texto": "TALLA 40, «LO QUE HAY»",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "cámara a los pies caminando con zapato grande (actuado)",
+       "archivo": "12-01-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 2.7
+    },
+    {
+     "dur": 3.7,
+     "voz": "Se tropieza, le salen ampollas y termina el día agotada.",
+     "texto": "TROPIEZOS Y AMPOLLAS",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "pie con ampolla / parche (ilustrativo)",
+       "archivo": "12-02-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 2,
+     "t0": 2.7,
+     "t1": 6.4
+    },
+    {
+     "dur": 3.4,
+     "voz": "Un zapato grande no solo incomoda: te hace caer.",
+     "texto": "UN ZAPATO GRANDE TE HACE CAER",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 6.4,
+     "t1": 9.8
+    },
+    {
+     "dur": 4.8,
+     "voz": "Existe EPP para mujer: calzado desde la talla 35 y chalecos que calzan.",
+     "texto": "EPP PARA MUJER EXISTE",
+     "sub": "calzado desde talla 35",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "v",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "calzado de seguridad Femme (catálogo)",
+       "archivo": "12-04-1-foto"
+      },
+      {
+       "tipo": "foto",
+       "desc": "chaleco mujer (catálogo)",
+       "archivo": "12-04-2-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 9.8,
+     "t1": 14.6
+    },
+    {
+     "dur": 4.4,
+     "voz": "Etiqueta a la compañera que necesita ver esto. La manada se cuida.",
+     "texto": "ETIQUETA A LA COMPAÑERA",
+     "sub": "Historia ilustrativa · wolfpatrol.cl",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 14.6,
+     "t1": 19.0
+    }
+   ],
+   "caption": "En faena también hay mujeres, y su EPP tiene que calzar. 👢🐺 Etiqueta a la compañera que necesita ver esto.\nHistoria ilustrativa.",
+   "hashtags": "#EPPmujer #mujeresenfaena #mujeresenmineria #seguridadlaboral #WolfPatrol",
+   "portada": "TALLA 40, «LO QUE HAY»",
+   "variante": "Ángulo B: en primera persona, texto en pantalla como diario.",
+   "verificar": [
+    "Escena actuada: mantener 'Historia ilustrativa'.",
+    "Talla 35 en calzado Femme según tu reel; confirmar catálogo."
+   ],
+   "duracion": 19.0,
+   "palabras": 51,
+   "ritmo": 2.68
+  },
+  {
+   "num": 13,
+   "slug": "regalo-de-navidad-para-tu-cuadrilla",
+   "tema": "Regalo de Navidad para tu cuadrilla",
+   "serie": "Fin de año",
+   "objetivo": "Compartidos (sends) + ventas B2B",
+   "cta": "Etiqueta a quien decide el regalo de tu empresa.",
+   "urgencia": "PUBLICAR ANTES DEL 23-DIC.",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Qué le regalas a tu equipo esta Navidad?",
+     "pantalla": "¿QUÉ REGALARLES?",
+     "visual": "Caja de regalo."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "El mejor regalo de empresa no es una canasta.",
+     "pantalla": "NO ES UNA CANASTA",
+     "visual": "Canasta tachada."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Algo que usan todos los días, con su nombre.",
+     "pantalla": "CON SU NOMBRE",
+     "visual": "Parche bordado."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Este regalo lo usan los 365 días.",
+     "pantalla": "LO USAN 365 DÍAS",
+     "visual": "Calendario."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "3 regalos de Navidad que tu cuadrilla sí va a usar.",
+     "pantalla": "3 REGALOS ÚTILES",
+     "visual": "Tres productos."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 3.1,
+     "voz": "¿Qué le regalas a tu equipo esta Navidad?",
+     "texto": "¿QUÉ LES REGALAS?",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "caja de regalo con ropa de trabajo",
+       "archivo": "13-01-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 3.1
+    },
+    {
+     "dur": 2.4,
+     "voz": "Algo que usen todos los días.",
+     "texto": "ALGO QUE USEN TODOS LOS DÍAS",
+     "sub": "",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "polera/chaleco de trabajo (catálogo)",
+       "archivo": "13-02-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 3.1,
+     "t1": 5.5
+    },
+    {
+     "dur": 3.4,
+     "voz": "Con el logo de tu empresa y su nombre.",
+     "texto": "CON LOGO Y CON SU NOMBRE",
+     "sub": "",
+     "icono": "check",
+     "anim": "pl",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "parche bordado con nombre (catálogo)",
+       "archivo": "13-03-1-foto"
+      },
+      {
+       "tipo": "foto",
+       "desc": "polera con logo",
+       "archivo": "13-03-2-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 5.5,
+     "t1": 8.9
+    },
+    {
+     "dur": 3.4,
+     "voz": "Ropa de trabajo, EPP o un kit de verano.",
+     "texto": "ROPA · EPP · KIT DE VERANO",
+     "sub": "",
+     "icono": "sol",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "kit verano en faena (catálogo)",
+       "archivo": "13-04-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 8.9,
+     "t1": 12.3
+    },
+    {
+     "dur": 3.4,
+     "voz": "Factura, precio por volumen y despacho a todo Chile.",
+     "texto": "FACTURA · VOLUMEN · DESPACHO",
+     "sub": "a todo Chile",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 12.3,
+     "t1": 15.7
+    },
+    {
+     "dur": 4.4,
+     "voz": "Etiqueta a quien decide el regalo de tu empresa. Feliz Navidad, manada.",
+     "texto": "ETIQUETA A QUIEN DECIDE",
+     "sub": "wolfpatrol.cl · link en la bio",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 15.7,
+     "t1": 20.1
+    }
+   ],
+   "caption": "El mejor regalo de Navidad para tu equipo: algo que usen todos los días, con su nombre y el logo de tu empresa. 🎄🐺 Etiqueta a quien decide el regalo en tu empresa.\nCotiza en wolfpatrol.cl · link en la bio.",
+   "hashtags": "#RegaloEmpresa #RopaDeTrabajo #Navidad #Chile #WolfPatrol",
+   "portada": "¿QUÉ LES REGALAS?",
+   "variante": "Ángulo B: 'desempacando' el regalo (formato unboxing de 10 s).",
+   "verificar": [
+    "Plazos de despacho antes de Navidad: confirmar con logística antes de prometer fechas.",
+    "Música: usar audio de tendencia dentro de la app de Instagram, no bajar canciones con copyright."
+   ],
+   "duracion": 20.1,
+   "palabras": 53,
+   "ritmo": 2.64
+  },
+  {
+   "num": 14,
+   "slug": "5-reglas-que-no-se-negocian-2027",
+   "tema": "5 reglas de seguridad que no se negocian en 2027",
+   "serie": "Fin de año",
+   "objetivo": "Seguidores (resumen)",
+   "cta": "Síguenos para el 2027.",
+   "urgencia": "Publicar 27-31 dic.",
+   "hooks": [
+    {
+     "tipo": "Lista / número",
+     "verbal": "5 reglas de seguridad que no se negocian en 2027.",
+     "pantalla": "5 REGLAS 2027",
+     "visual": "Número 5 gigante."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "El próximo año no se negocia esto.",
+     "pantalla": "NO SE NEGOCIA",
+     "visual": "Mano que tacha 'negociar'."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Lo que repetimos todo el año, en 20 segundos.",
+     "pantalla": "EL AÑO EN 20 SEGUNDOS",
+     "visual": "Cronómetro."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Cuál de estas 5 incumpliste este año?",
+     "pantalla": "¿CUÁL INCUMPLISTE?",
+     "visual": "Lista."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Lo que más repetimos en 2026.",
+     "pantalla": "LO MÁS REPETIDO DE 2026",
+     "visual": "Calendario 2026."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 3.7,
+     "voz": "Cinco reglas de seguridad que no se negocian en 2027.",
+     "texto": "5 REGLAS PARA 2027",
+     "sub": "no se negocian",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 3.7
+    },
+    {
+     "dur": 2.7,
+     "voz": "Uno: revisa el arnés antes de subir.",
+     "texto": "1 · REVISA EL ARNÉS",
+     "sub": "antes de subir",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 2,
+     "t0": 3.7,
+     "t1": 6.4
+    },
+    {
+     "dur": 4.1,
+     "voz": "Dos: si dejó de sudar y está rojo, llama al 131.",
+     "texto": "2 · SI NO SUDA: 131",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "pl",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 6.4,
+     "t1": 10.5
+    },
+    {
+     "dur": 3.4,
+     "voz": "Tres: los tapones se ponen bien o no sirven.",
+     "texto": "3 · TAPONES BIEN PUESTOS",
+     "sub": "",
+     "icono": "check",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.5,
+     "t1": 13.9
+    },
+    {
+     "dur": 3.1,
+     "voz": "Cuatro: el polvo que no ves, igual daña.",
+     "texto": "4 · EL POLVO QUE NO VES DAÑA",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 13.9,
+     "t1": 17.0
+    },
+    {
+     "dur": 4.1,
+     "voz": "Cinco: el EPP tiene que calzar, y tiene que ser tuyo.",
+     "texto": "5 · TU EPP TIENE QUE CALZAR",
+     "sub": "",
+     "icono": "check",
+     "anim": "zo",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 17.0,
+     "t1": 21.1
+    },
+    {
+     "dur": 3.7,
+     "voz": "Síguenos para empezar el 2027 con la manada. Feliz año.",
+     "texto": "SÍGUENOS PARA EL 2027",
+     "sub": "La manada se cuida",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 21.1,
+     "t1": 24.8
+    }
+   ],
+   "caption": "5 reglas que no se negocian en 2027. 🐺 Síguenos para empezar el año con la manada.",
+   "hashtags": "#2027 #seguridadlaboral #prevencionderiesgos #EPP #WolfPatrol",
+   "portada": "5 REGLAS 2027",
+   "variante": "Ángulo B: formato 'resumen del año' mostrando miniaturas de tus reels más vistos.",
+   "verificar": [],
+   "duracion": 24.8,
+   "palabras": 66,
+   "ritmo": 2.66
+  },
+  {
+   "num": 15,
+   "slug": "indice-uv-semaforo",
+   "tema": "Índice UV por color: qué hacer en cada uno",
+   "serie": "Verano seguro",
+   "objetivo": "Guardados (saves)",
+   "cta": "Guárdalo para el verano.",
+   "urgencia": "Diciembre-febrero.",
+   "hooks": [
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(5 colores en secuencia) Qué hacer en cada color del UV.",
+     "pantalla": "EL SEMÁFORO DEL SOL",
+     "visual": "Cinco pantallas de color."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Sabes qué significa el UV 8?",
+     "pantalla": "¿QUÉ ES UV 8?",
+     "visual": "Número 8 en rojo."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Mirar solo la temperatura y no el índice UV.",
+     "pantalla": "MIRA EL UV, NO LA TEMP.",
+     "visual": "Termómetro vs UV."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "5 colores del UV y qué hacer en cada uno.",
+     "pantalla": "5 COLORES · 5 ACCIONES",
+     "visual": "Paleta."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Un día nublado también puede quemarte.",
+     "pantalla": "NUBLADO TAMBIÉN QUEMA",
+     "visual": "Cielo nublado."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.4,
+     "voz": "El semáforo del sol: qué hacer en cada color del índice UV.",
+     "texto": "EL SEMÁFORO DEL SOL",
+     "sub": "índice UV",
+     "icono": "sol",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.4
+    },
+    {
+     "dur": 3.4,
+     "voz": "Verde, UV 1 a 2, bajo: lentes y listo.",
+     "texto": "VERDE · UV 1–2",
+     "sub": "bajo: lentes",
+     "icono": "sol",
+     "anim": "zi",
+     "fondo": "v",
+     "assets": [],
+     "sfx": "ding",
+     "n": 2,
+     "t0": 4.4,
+     "t1": 7.8
+    },
+    {
+     "dur": 2.7,
+     "voz": "Amarillo, 3 a 5: bloqueador y gorro.",
+     "texto": "AMARILLO · UV 3–5",
+     "sub": "moderado: bloqueador y gorro",
+     "icono": "sol",
+     "anim": "zi",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 7.8,
+     "t1": 10.5
+    },
+    {
+     "dur": 3.7,
+     "voz": "Naranja, 6 a 7: sombra al mediodía y nuca cubierta.",
+     "texto": "NARANJA · UV 6–7",
+     "sub": "alto: sombra al mediodía + nuca",
+     "icono": "sol",
+     "anim": "zi",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.5,
+     "t1": 14.2
+    },
+    {
+     "dur": 4.1,
+     "voz": "Rojo, 8 a 10: menos exposición y pausas a la sombra.",
+     "texto": "ROJO · UV 8–10",
+     "sub": "muy alto: pausas a la sombra",
+     "icono": "alerta",
+     "anim": "zi",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 14.2,
+     "t1": 18.3
+    },
+    {
+     "dur": 3.1,
+     "voz": "Violeta, 11 o más: evita el sol directo.",
+     "texto": "VIOLETA · UV 11+",
+     "sub": "extremo: máxima protección",
+     "icono": "alerta",
+     "anim": "zi",
+     "fondo": "p",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 18.3,
+     "t1": 21.4
+    },
+    {
+     "dur": 3.1,
+     "voz": "Guárdalo para el verano. La manada se cuida.",
+     "texto": "GUÁRDALO PARA EL VERANO",
+     "sub": "wolfpatrol.cl · kit de verano",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 21.4,
+     "t1": 24.5
+    }
+   ],
+   "caption": "El semáforo del sol para trabajar al aire libre. ☀️ Guárdalo para todo el verano. 🐺\n[VERIFICAR rangos contra la escala OMS/DMC antes de publicar].",
+   "hashtags": "#IndiceUV #proteccionsolar #trabajoalairelibre #seguridadlaboral #WolfPatrol",
+   "portada": "EL SEMÁFORO DEL SOL",
+   "variante": "Ángulo B: un reel por color (serie de 5).",
+   "verificar": [
+    "Rangos UV: escala OMS (verde 1-2, amarillo 3-5, naranja 6-7, rojo 8-10, violeta 11+). Confirmar con DMC.",
+    "Las acciones por color son recomendaciones generales."
+   ],
+   "duracion": 24.5,
+   "palabras": 65,
+   "ritmo": 2.65
+  },
+  {
+   "num": 16,
+   "slug": "trabajos-en-caliente-una-chispa",
+   "tema": "Trabajo en caliente en verano: una chispa basta",
+   "serie": "Verano seguro",
+   "objetivo": "Guardados (saves)",
+   "cta": "Guárdalo para tu próximo trabajo en caliente.",
+   "urgencia": "Temporada de incendios (verano).",
+   "hooks": [
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Una chispa de esmeril puede partir un incendio.",
+     "pantalla": "UNA CHISPA BASTA",
+     "visual": "Chispas en cámara lenta."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "4 cosas antes de soldar o esmerilar en verano.",
+     "pantalla": "4 COSAS ANTES DE SOLDAR",
+     "visual": "Cuatro casillas."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "El error de soldar con material inflamable cerca.",
+     "pantalla": "NADA INFLAMABLE CERCA",
+     "visual": "Cartón junto a chispas."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Tienes el extintor a la mano cuando sueldas?",
+     "pantalla": "¿EXTINTOR A LA MANO?",
+     "visual": "Extintor al fondo."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "Apagaste el equipo: el riesgo sigue.",
+     "pantalla": "APAGAR NO ES TERMINAR",
+     "visual": "Interruptor apagado."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 3.7,
+     "voz": "Una chispa de esmeril o soldadura puede partir un incendio.",
+     "texto": "UNA CHISPA BASTA",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "chispas de esmeril en cámara lenta",
+       "archivo": "16-01-1-clip"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 3.7
+    },
+    {
+     "dur": 2.7,
+     "voz": "Uno: retira todo lo inflamable del área.",
+     "texto": "1 · RETIRA LO INFLAMABLE",
+     "sub": "",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "zona despejada de cartón y madera",
+       "archivo": "16-02-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 2,
+     "t0": 3.7,
+     "t1": 6.4
+    },
+    {
+     "dur": 2.7,
+     "voz": "Dos: extintor cargado y a la mano.",
+     "texto": "2 · EXTINTOR A LA MANO",
+     "sub": "",
+     "icono": "check",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "extintor junto al puesto (catálogo)",
+       "archivo": "16-03-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 6.4,
+     "t1": 9.1
+    },
+    {
+     "dur": 3.1,
+     "voz": "Tres: una persona vigilando dónde caen las chispas.",
+     "texto": "3 · ALGUIEN VIGILA",
+     "sub": "dónde caen las chispas",
+     "icono": "check",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 9.1,
+     "t1": 12.2
+    },
+    {
+     "dur": 3.4,
+     "voz": "Cuatro: revisa el lugar un rato después de terminar.",
+     "texto": "4 · REVISA DESPUÉS",
+     "sub": "un rato tras terminar",
+     "icono": "reloj",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 12.2,
+     "t1": 15.6
+    },
+    {
+     "dur": 4.1,
+     "voz": "Guárdalo para tu próximo trabajo en caliente. La manada se cuida.",
+     "texto": "GUÁRDALO",
+     "sub": "para tu próximo trabajo en caliente",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 15.6,
+     "t1": 19.7
+    }
+   ],
+   "caption": "Una chispa basta. 🔥 Guarda los 4 pasos para tu próximo trabajo en caliente. 🐺",
+   "hashtags": "#TrabajosEnCaliente #soldadura #PrevencionDeIncendios #seguridadlaboral #WolfPatrol",
+   "portada": "UNA CHISPA BASTA",
+   "variante": "Ángulo B: contraste 'antes/después' de un área despejada vs. con cartones.",
+   "verificar": [
+    "Los pasos son criterio general; los permisos de trabajo en caliente dependen de cada empresa/obra."
+   ],
+   "duracion": 19.7,
+   "palabras": 52,
+   "ritmo": 2.64
+  },
+  {
+   "num": 17,
+   "slug": "primeros-20-segundos-quemadura-y-corte",
+   "tema": "Primeros 20 segundos: quemadura y corte",
+   "serie": "Primeros 20 segundos",
+   "objetivo": "Seguidores (serie)",
+   "cta": "Síguenos para el próximo episodio.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Te quemaste o te cortaste? Lo que haces en 20 segundos importa.",
+     "pantalla": "LOS PRIMEROS 20 SEGUNDOS",
+     "visual": "Cronómetro."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "El error con una quemadura: ponerle hielo.",
+     "pantalla": "NO LE PONGAS HIELO",
+     "visual": "Hielo tachado."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "2 accidentes, 2 reglas simples.",
+     "pantalla": "2 ACCIDENTES · 2 REGLAS",
+     "visual": "Dos iconos."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "No revientes la ampolla.",
+     "pantalla": "NO LA REVIENTES",
+     "visual": "Mano que se aleja."
+    },
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(corte) Mano con herida, presión directa.",
+     "pantalla": "PRESIÓN DIRECTA",
+     "visual": "Mano presionando paño."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 2.4,
+     "voz": "Primeros veinte segundos: quemadura y corte.",
+     "texto": "PRIMEROS 20 SEGUNDOS",
+     "sub": "quemadura y corte",
+     "icono": "reloj",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 2.4
+    },
+    {
+     "dur": 3.1,
+     "voz": "Quemadura: enfría con agua fresca corriente varios minutos.",
+     "texto": "QUEMADURA: AGUA FRESCA",
+     "sub": "varios minutos · agua corriente",
+     "icono": "gota",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "agua corriendo sobre la mano (ilustrativo)",
+       "archivo": "17-02-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 2.4,
+     "t1": 5.5
+    },
+    {
+     "dur": 2.7,
+     "voz": "Sin hielo, y no revientes las ampollas.",
+     "texto": "SIN HIELO · NO REVIENTES",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "pl",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 5.5,
+     "t1": 8.2
+    },
+    {
+     "dur": 2.7,
+     "voz": "Corte: presión directa con un paño limpio.",
+     "texto": "CORTE: PRESIÓN DIRECTA",
+     "sub": "paño limpio",
+     "icono": "check",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "presión con paño sobre herida (ilustrativo)",
+       "archivo": "17-04-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 4,
+     "t0": 8.2,
+     "t1": 10.9
+    },
+    {
+     "dur": 3.7,
+     "voz": "Si sangra mucho, es grande o es profunda: urgencia, 131.",
+     "texto": "SI ES GRANDE O PROFUNDA: 131",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 5,
+     "t0": 10.9,
+     "t1": 14.6
+    },
+    {
+     "dur": 2.4,
+     "voz": "Esto no reemplaza la atención médica.",
+     "texto": "NO REEMPLAZA LA ATENCIÓN MÉDICA",
+     "sub": "SAMU 131",
+     "icono": "alerta",
+     "anim": "fix",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "",
+     "n": 6,
+     "t0": 14.6,
+     "t1": 17.0
+    },
+    {
+     "dur": 3.4,
+     "voz": "Síguenos para el próximo episodio. La manada se cuida.",
+     "texto": "SÍGUENOS: PRÓXIMO EPISODIO",
+     "sub": "",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 7,
+     "t0": 17.0,
+     "t1": 20.4
+    }
+   ],
+   "caption": "Primeros 20 segundos, episodio 2: quemadura y corte. 🐺 Síguenos para el próximo episodio.\nNo reemplaza la atención médica. SAMU 131.",
+   "hashtags": "#PrimerosAuxilios #seguridadlaboral #prevencionderiesgos #faena #WolfPatrol",
+   "portada": "PRIMEROS 20 SEGUNDOS",
+   "variante": "Ángulo B: solo quemadura, con cronómetro de 20 s.",
+   "verificar": [
+    "Ep. 1 fue tu reel del ojo. Revisa el contenido con un prevencionista o paramédico antes de publicar.",
+    "Tiempo de enfriado ('varios minutos') sin cifra a propósito."
+   ],
+   "duracion": 20.4,
+   "palabras": 53,
+   "ritmo": 2.6
+  },
+  {
+   "num": 18,
+   "slug": "cuanto-cuesta-no-usar-epp",
+   "tema": "¿Cuánto cuesta no usar EPP?",
+   "serie": "Cuentas claras",
+   "objetivo": "Compartidos (sends)",
+   "cta": "Mándaselo a quien compra los EPP.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Contradicción",
+     "verbal": "El EPP no es un gasto. Mira lo que cuesta no usarlo.",
+     "pantalla": "¿GASTO O INVERSIÓN?",
+     "visual": "Balanza."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Cuánto cuesta un clavo en el pie?",
+     "pantalla": "¿CUÁNTO CUESTA UN CLAVO?",
+     "visual": "Clavo en suela."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "Un par de zapatos vs. semanas de licencia.",
+     "pantalla": "ZAPATOS VS. LICENCIA",
+     "visual": "Dos platos de balanza."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "La cuenta que nadie hace antes de un accidente.",
+     "pantalla": "LA CUENTA QUE NADIE HACE",
+     "visual": "Calculadora."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "Ahorrar en EPP es lo más caro que hay.",
+     "pantalla": "AHORRAR EN EPP SALE CARO",
+     "visual": "Billete tachado."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 2.7,
+     "voz": "¿Cuánto cuesta un clavo en el pie?",
+     "texto": "¿CUÁNTO CUESTA UN CLAVO?",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "r",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "clavo atravesando suela (ilustrativo)",
+       "archivo": "18-01-1-foto"
+      }
+     ],
+     "sfx": "golpe",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 2.7
+    },
+    {
+     "dur": 2.6,
+     "voz": "Dolor, licencia, días sin pega.",
+     "texto": "DOLOR · LICENCIA · DÍAS SIN PEGA",
+     "sub": "",
+     "icono": "cruz",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 2.7,
+     "t1": 5.3
+    },
+    {
+     "dur": 3.7,
+     "voz": "Del otro lado: un par de zapatos con planta anticlavo.",
+     "texto": "EL OTRO LADO: UN PAR DE ZAPATOS",
+     "sub": "planta anticlavo",
+     "icono": "check",
+     "anim": "pl",
+     "fondo": "v",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "zapato de seguridad con plantilla antiperforante (catálogo)",
+       "archivo": "18-03-1-foto"
+      }
+     ],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 5.3,
+     "t1": 9.0
+    },
+    {
+     "dur": 5.1,
+     "voz": "El EPP no es un gasto: es lo que te deja volver a casa.",
+     "texto": "NO ES UN GASTO",
+     "sub": "es volver a casa",
+     "icono": "check",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "golpe",
+     "n": 4,
+     "t0": 9.0,
+     "t1": 14.1
+    },
+    {
+     "dur": 4.8,
+     "voz": "Mándaselo a quien compra los EPP en tu empresa. La manada se cuida.",
+     "texto": "MÁNDASELO A QUIEN COMPRA",
+     "sub": "wolfpatrol.cl · precio por volumen",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 14.1,
+     "t1": 18.9
+    }
+   ],
+   "caption": "El EPP no es un gasto: es lo que te deja volver a casa. 🐺 Mándaselo a quien compra los EPP en tu empresa.",
+   "hashtags": "#EPP #calzadodeseguridad #prevencionderiesgos #seguridadlaboral #WolfPatrol",
+   "portada": "¿CUÁNTO CUESTA UN CLAVO?",
+   "variante": "Ángulo B: versión con cifras reales (precio del zapato vs. costo de una licencia) [VERIFICAR].",
+   "verificar": [
+    "No se muestran cifras a propósito. Si agregas precios o costos de licencias, usa datos reales y vigentes."
+   ],
+   "duracion": 18.9,
+   "palabras": 49,
+   "ritmo": 2.59
+  },
+  {
+   "num": 19,
+   "slug": "a-o-b-que-zapato-elegir",
+   "tema": "A o B: ¿qué zapato de seguridad te toca?",
+   "serie": "A o B",
+   "objetivo": "Comentarios (comments)",
+   "cta": "Comenta A o B.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Frío y lluvia, o taller y aceite? Elige A o B.",
+     "pantalla": "¿A O B?",
+     "visual": "Pantalla dividida."
+    },
+    {
+     "tipo": "Contradicción",
+     "verbal": "Dos zapatos iguales por fuera. Distintos por dentro.",
+     "pantalla": "IGUALES POR FUERA",
+     "visual": "Dos zapatos idénticos."
+    },
+    {
+     "tipo": "Error común",
+     "verbal": "El error de comprar el zapato por la foto.",
+     "pantalla": "NO COMPRES POR LA FOTO",
+     "visual": "Foto tachada."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "2 zapatos, 2 trabajos distintos.",
+     "pantalla": "2 ZAPATOS · 2 TRABAJOS",
+     "visual": "Dos tarjetas."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Te decimos cuál es tu zapato si comentas.",
+     "pantalla": "COMENTA Y TE DECIMOS",
+     "visual": "Globo de comentario."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 4.4,
+     "voz": "Dos zapatos que se ven iguales por fuera. La diferencia está adentro.",
+     "texto": "IGUALES POR FUERA",
+     "sub": "distintos por dentro",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "dos zapatos de seguridad idénticos por fuera",
+       "archivo": "19-01-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 4.4
+    },
+    {
+     "dur": 3.1,
+     "voz": "A: para frío y lluvia. Impermeable y abrigado.",
+     "texto": "A · FRÍO Y LLUVIA",
+     "sub": "impermeable + forro",
+     "icono": "gota",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "zapato A impermeable/forrado (catálogo)",
+       "archivo": "19-02-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 2,
+     "t0": 4.4,
+     "t1": 7.5
+    },
+    {
+     "dur": 3.4,
+     "voz": "B: para taller y aceite. Suela que resiste hidrocarburos.",
+     "texto": "B · TALLER Y ACEITE",
+     "sub": "suela antideslizante, resiste hidrocarburos",
+     "icono": "alerta",
+     "anim": "pr",
+     "fondo": "n",
+     "assets": [
+      {
+       "tipo": "foto",
+       "desc": "zapato B suela hidrocarburos (catálogo)",
+       "archivo": "19-03-1-foto"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 3,
+     "t0": 7.5,
+     "t1": 10.9
+    },
+    {
+     "dur": 2.7,
+     "voz": "¿Cuál eres tú? Comenta A o B.",
+     "texto": "¿A O B?",
+     "sub": "",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.9,
+     "t1": 13.6
+    },
+    {
+     "dur": 4.8,
+     "voz": "Comenta tu letra y te decimos cuál te conviene. La manada se cuida.",
+     "texto": "COMENTA A O B",
+     "sub": "te decimos cuál te conviene · wolfpatrol.cl",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 13.6,
+     "t1": 18.4
+    }
+   ],
+   "caption": "¿Frío y lluvia (A) o taller y aceite (B)? 🥾 Comenta tu letra y te decimos cuál te conviene. 🐺",
+   "hashtags": "#zapatosdeseguridad #EPP #calzadodeseguridad #faena #WolfPatrol",
+   "portada": "¿A O B?",
+   "variante": "Ángulo B: tres opciones (A, B, C) para sumar más respuestas.",
+   "verificar": [
+    "Elegir 2 modelos reales del catálogo y confirmar sus características antes de afirmar 'impermeable', 'forro', etc."
+   ],
+   "duracion": 18.4,
+   "palabras": 49,
+   "ritmo": 2.66
+  },
+  {
+   "num": 20,
+   "slug": "detras-de-camara-kit-de-una-cuadrilla",
+   "tema": "Detrás de cámara: así armamos el kit de una cuadrilla",
+   "serie": "Detrás de cámara",
+   "objetivo": "Seguidores (marca)",
+   "cta": "Síguenos para ver el próximo pedido.",
+   "urgencia": "Cualquier fecha.",
+   "hooks": [
+    {
+     "tipo": "Visual / acción",
+     "verbal": "(empaque rápido) Llega un pedido para toda una cuadrilla…",
+     "pantalla": "LLEGA UN PEDIDO",
+     "visual": "Caja abriéndose en timelapse."
+    },
+    {
+     "tipo": "Curiosidad",
+     "verbal": "Así sale un pedido para toda una cuadrilla.",
+     "pantalla": "ASÍ SALE UN PEDIDO",
+     "visual": "Bodega."
+    },
+    {
+     "tipo": "Resultado concreto",
+     "verbal": "De la orden al despacho en un reel.",
+     "pantalla": "DE LA ORDEN AL DESPACHO",
+     "visual": "Timeline."
+    },
+    {
+     "tipo": "Pregunta al dolor",
+     "verbal": "¿Cómo se arma el EPP de una cuadrilla entera?",
+     "pantalla": "¿CÓMO SE ARMA UN KIT?",
+     "visual": "Mesa de armado."
+    },
+    {
+     "tipo": "Lista / número",
+     "verbal": "4 pasos para equipar a tu cuadrilla.",
+     "pantalla": "4 PASOS",
+     "visual": "Cuatro cajas."
+    }
+   ],
+   "escenas": [
+    {
+     "dur": 3.7,
+     "voz": "Llega un pedido para toda una cuadrilla. Así lo armamos.",
+     "texto": "LLEGA UN PEDIDO",
+     "sub": "para toda una cuadrilla",
+     "icono": "alerta",
+     "anim": "punch",
+     "fondo": "a",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "caja/pedido llegando (timelapse en bodega)",
+       "archivo": "20-01-1-clip"
+      }
+     ],
+     "sfx": "whoosh",
+     "n": 1,
+     "t0": 0.0,
+     "t1": 3.7
+    },
+    {
+     "dur": 3.7,
+     "voz": "Uno: elegimos el EPP según el riesgo de cada trabajo.",
+     "texto": "1 · EPP SEGÚN EL RIESGO",
+     "sub": "",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "seleccionando productos en bodega",
+       "archivo": "20-02-1-clip"
+      }
+     ],
+     "sfx": "ding",
+     "n": 2,
+     "t0": 3.7,
+     "t1": 7.4
+    },
+    {
+     "dur": 3.1,
+     "voz": "Dos: revisamos talla y cantidad, persona por persona.",
+     "texto": "2 · TALLA Y CANTIDAD",
+     "sub": "",
+     "icono": "check",
+     "anim": "pl",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "revisando tallas con lista",
+       "archivo": "20-03-1-clip"
+      }
+     ],
+     "sfx": "ding",
+     "n": 3,
+     "t0": 7.4,
+     "t1": 10.5
+    },
+    {
+     "dur": 2.4,
+     "voz": "Tres: lo empacamos con cuidado.",
+     "texto": "3 · EMPAQUE",
+     "sub": "",
+     "icono": "check",
+     "anim": "pr",
+     "fondo": "c",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "empacando caja (timelapse)",
+       "archivo": "20-04-1-clip"
+      }
+     ],
+     "sfx": "ding",
+     "n": 4,
+     "t0": 10.5,
+     "t1": 12.9
+    },
+    {
+     "dur": 2.7,
+     "voz": "Cuatro: despacho a todo Chile, con factura.",
+     "texto": "4 · DESPACHO A TODO CHILE",
+     "sub": "con factura",
+     "icono": "check",
+     "anim": "zi",
+     "fondo": "v",
+     "assets": [
+      {
+       "tipo": "clip",
+       "desc": "caja saliendo / etiqueta de despacho",
+       "archivo": "20-05-1-clip"
+      }
+     ],
+     "sfx": "ding",
+     "n": 5,
+     "t0": 12.9,
+     "t1": 15.6
+    },
+    {
+     "dur": 3.7,
+     "voz": "Síguenos para ver el próximo pedido. La manada se cuida.",
+     "texto": "SÍGUENOS: PRÓXIMO PEDIDO",
+     "sub": "wolfpatrol.cl",
+     "icono": "",
+     "anim": "fix",
+     "fondo": "n",
+     "assets": [],
+     "sfx": "ding",
+     "n": 6,
+     "t0": 15.6,
+     "t1": 19.3
+    }
+   ],
+   "caption": "Así armamos el kit de una cuadrilla, de la orden al despacho. 📦🐺 Síguenos para ver el próximo pedido.",
+   "hashtags": "#detrasdecamara #EPP #ropadetrabajo #Chile #WolfPatrol",
+   "portada": "LLEGA UN PEDIDO",
+   "variante": "Ángulo B: formato ASMR (solo sonidos de empaque, sin voz).",
+   "verificar": [
+    "Necesitas grabar tu bodega real. No inventes el tamaño del pedido: usa uno real."
+   ],
+   "duracion": 19.3,
+   "palabras": 50,
+   "ritmo": 2.59
+  }
+ ]
+}
