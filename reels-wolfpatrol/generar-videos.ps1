@@ -17,6 +17,8 @@
   .\generar-videos.ps1 -Reel 1,4,9          # solo esos
   .\generar-videos.ps1 -Reel 1 -SoloTarjetas  # solo dibuja las tarjetas (prueba rapida, sin ffmpeg)
   .\generar-videos.ps1 -Reel 1 -SinVoz      # video mudo
+  .\generar-videos.ps1 -ListarVoces         # ver las voces instaladas
+  .\generar-videos.ps1 -Reel 1 -Voz Sabina  # usar una voz concreta
   .\generar-videos.ps1 -Musica C:\musica\fondo.mp3
 #>
 [CmdletBinding()]
@@ -27,6 +29,7 @@ param(
     [string]$Voz,
     [int]$Velocidad = 1,
     [switch]$SinVoz,
+    [switch]$ListarVoces,
     [switch]$SoloTarjetas,
     [switch]$Rehacer
 )
@@ -40,6 +43,18 @@ $nb = [string][char]0x00A0
 $mid = [string][char]0x00B7
 
 Add-Type -AssemblyName System.Drawing
+
+if ($ListarVoces) {
+    Add-Type -AssemblyName System.Speech
+    $tmp = New-Object System.Speech.Synthesis.SpeechSynthesizer
+    Write-Host 'Voces instaladas (usa el nombre con -Voz, por ejemplo -Voz Sabina):'
+    foreach ($v in $tmp.GetInstalledVoices()) {
+        $i = $v.VoiceInfo
+        Write-Host ('  {0}   [{1}, {2}]' -f $i.Name, $i.Culture.Name, $i.Gender)
+    }
+    $tmp.Dispose()
+    exit 0
+}
 
 # ---------------------------------------------------------------- requisitos
 if (-not $SoloTarjetas) {

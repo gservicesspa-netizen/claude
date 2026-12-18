@@ -32,7 +32,7 @@ Set-ExecutionPolicy -Scope Process Bypass      # solo para esta ventana
 ```
 Resultado: `salida\NN-slug\NN-slug.mp4` (1080×1920, 30 fps) + `portada.png`.
 
-Opciones: `-Reel 1,4,9` · `-SinVoz` · `-Voz Sabina` · `-Velocidad 2` (voz más rápida) · `-Musica ruta.mp3` · `-Rehacer`.
+Opciones: `-Reel 1,4,9` · `-SinVoz` · `-ListarVoces` · `-Voz Sabina` · `-Velocidad 2` (voz más rápida) · `-Musica ruta.mp3` · `-Rehacer`.
 
 ## Mejorar la calidad
 - Sin fotos ni clips los videos salen **solo con tarjetas de texto animadas** (funcionales pero simples).
