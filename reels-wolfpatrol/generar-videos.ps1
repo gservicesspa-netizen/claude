@@ -18,6 +18,7 @@
   .\generar-videos.ps1 -Reel 1 -SoloTarjetas  # solo dibuja las tarjetas (prueba rapida, sin ffmpeg)
   .\generar-videos.ps1 -Reel 1 -SinVoz      # video mudo
   .\generar-videos.ps1 -ListarVoces         # ver las voces instaladas
+  (Si existe assets\voz\NN\NN-SS.wav -voz clonada, ver herramientas\voces-lote.py- se usa ese audio; -UsarVozWindows lo ignora)
   .\generar-videos.ps1 -Reel 1 -Voz Sabina  # usar una voz concreta
   .\generar-videos.ps1 -Musica C:\musica\fondo.mp3
 #>
@@ -30,6 +31,7 @@ param(
     [int]$Velocidad = 1,
     [switch]$SinVoz,
     [switch]$ListarVoces,
+    [switch]$UsarVozWindows,
     [switch]$SoloTarjetas,
     [switch]$Rehacer
 )
@@ -227,14 +229,14 @@ if (-not $SoloTarjetas -and -not $SinVoz) {
     }
     if (-not $elegida) { $elegida = $instaladas | Where-Object { $_.Culture.Name -like 'es*' } | Select-Object -First 1 }
     if (-not $elegida) {
-        Write-Host 'No hay ninguna voz en espanol instalada.' -ForegroundColor Red
-        Write-Host 'Windows: Configuracion > Hora e idioma > Idioma y region > agrega Espanol y sus "Voz/Habla". O usa -SinVoz.' -ForegroundColor Yellow
-        exit 1
+        Write-Host 'Aviso: no hay voz de Windows en espanol. Solo se usaran las voces clonadas (assets\voz); las escenas sin audio quedaran mudas.' -ForegroundColor Yellow
+        $script:sp.Dispose(); $script:sp = $null
+    } else {
+        $script:sp.SelectVoice($elegida.Name)
+        $script:sp.Rate = [Math]::Max(-10, [Math]::Min(10, $Velocidad))
+        $script:sp.Volume = 100
+        Write-Host ("Voz de Windows: " + $elegida.Name + " (" + $elegida.Culture.Name + ")")
     }
-    $script:sp.SelectVoice($elegida.Name)
-    $script:sp.Rate = [Math]::Max(-10, [Math]::Min(10, $Velocidad))
-    $script:sp.Volume = 100
-    Write-Host ("Voz: " + $elegida.Name + " (" + $elegida.Culture.Name + ")")
 }
 
 $pronuncia = [ordered]@{
@@ -309,11 +311,20 @@ function Build-Escena($r, $e, [string]$dir, [string]$ruta) {
 
     # voz
     $durVoz = 0.0
-    if ($script:sp -and $e.voz) {
+    $hayVoz = $false
+    $clonada = Join-Path $raiz ('assets\voz\' + ('{0:00}' -f [int]$r.num) + '\' + ('{0:00}-{1:00}.wav' -f [int]$r.num, [int]$e.n))
+    if ((-not $SinVoz) -and (-not $UsarVozWindows) -and (Test-Path $clonada)) {
+        Copy-Item $clonada $wav -Force
+        $durVoz = Get-Duracion $wav
+        $hayVoz = $true
+        $voces.clonada++
+    } elseif ($script:sp -and $e.voz) {
         $script:sp.SetOutputToWaveFile($wav)
         $script:sp.Speak((Get-TextoVoz ([string]$e.voz)))
         $script:sp.SetOutputToNull()
         $durVoz = Get-Duracion $wav
+        $hayVoz = $true
+        $voces.windows++
     }
     $D = [Math]::Max([double]$e.dur, $durVoz + 0.35)
     $Ds = $D.ToString('0.###', $inv)
@@ -335,7 +346,7 @@ function Build-Escena($r, $e, [string]$dir, [string]$ruta) {
         $in += '-loop 1 -framerate 30 -t ' + $Ds + ' -i ' + (Q $png) + ' '
         $iv = 2
     }
-    if ($script:sp -and (Test-Path $wav)) { $in += '-i ' + (Q $wav) + ' ' } else { $in += '-f lavfi -t ' + $Ds + ' -i anullsrc=r=44100:cl=stereo ' }
+    if ($hayVoz -and (Test-Path $wav)) { $in += '-i ' + (Q $wav) + ' ' } else { $in += '-f lavfi -t ' + $Ds + ' -i anullsrc=r=44100:cl=stereo ' }
     if ($sfx) { $in += '-i ' + (Q $sfx) + ' ' }
 
     # filtros
@@ -352,7 +363,7 @@ function Build-Escena($r, $e, [string]$dir, [string]$ruta) {
     $fa = "[${ia}:a]aresample=44100,aformat=channel_layouts=stereo,apad[a0]"
     if ($sfx) {
         $isx = $iv + 1
-        $fa += ";[${isx}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.6[s];[a0][s]amix=inputs=2:duration=first:dropout_transition=0,volume=2[a]"
+        $fa += ";[${isx}:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.6[s];[a0][s]amix=inputs=2:duration=first:dropout_transition=0,volume=2,alimiter=limit=0.9:level=disabled[a]"
     } else {
         $fa += ";[a0]anull[a]"
     }
@@ -377,6 +388,7 @@ if ($musicaRuta -and -not (Test-Path $musicaRuta)) { throw "No existe la musica:
 if ($musicaRuta) { Write-Host "Musica de fondo: $musicaRuta" }
 
 $resumen = @()
+$voces = @{ clonada = 0; windows = 0 }
 foreach ($r in $lista) {
     $base = ('{0:00}-{1}' -f [int]$r.num, $r.slug)
     $dir = Join-Path $Salida $base
@@ -415,7 +427,7 @@ foreach ($r in $lista) {
     Invoke-Ffmpeg ('-y -hide_banner -loglevel error -f concat -safe 0 -i ' + (Q $lst) + ' -c copy ' + (Q $sinMusica)) (Join-Path $dir 'unir.log')
 
     if ($musicaRuta) {
-        $fm = '[1:a]volume=0.10[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0,volume=2[a]'
+        $fm = '[1:a]volume=0.10[m];[0:a][m]amix=inputs=2:duration=first:dropout_transition=0,volume=2,alimiter=limit=0.9:level=disabled[a]'
         Invoke-Ffmpeg ('-y -hide_banner -loglevel error -i ' + (Q $sinMusica) + ' -stream_loop -1 -i ' + (Q $musicaRuta) + ' -filter_complex ' + (Q $fm) + ' -map 0:v -map [a] -c:v copy -c:a aac -b:a 160k -shortest ' + (Q $final)) (Join-Path $dir 'musica.log')
         Remove-Item $sinMusica -Force
     } else {
@@ -431,6 +443,7 @@ if ($resumen.Count -gt 0) {
     Write-Host ''
     Write-Host 'Resumen:' -ForegroundColor Cyan
     foreach ($x in $resumen) { Write-Host ('  {0,-48} {1,4} s   con material: {2,2}   solo tarjeta: {3,2}' -f $x.Reel, $x.Segundos, $x.ConMaterial, $x.SoloTarjeta) }
+    Write-Host ("Voces usadas: {0} escena(s) con voz clonada, {1} con voz de Windows." -f $voces.clonada, $voces.windows)
     Write-Host "Videos en: $Salida"
     Write-Host 'Al publicar, agrega el audio de tendencia DENTRO de Instagram (derechos de musica).'
 }

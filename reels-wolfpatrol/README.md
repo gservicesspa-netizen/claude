@@ -34,6 +34,16 @@ Resultado: `salida\NN-slug\NN-slug.mp4` (1080×1920, 30 fps) + `portada.png`.
 
 Opciones: `-Reel 1,4,9` · `-SinVoz` · `-ListarVoces` · `-Voz Sabina` · `-Velocidad 2` (voz más rápida) · `-Musica ruta.mp3` · `-Rehacer`.
 
+## Voz clonada (VoxCPM2, local, sin tokens)
+Usa el mismo VoxCPM y `personajes.json` de `videos instagram\wolfpatrol-video`. Un audio por escena:
+```powershell
+& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py --reel 1          # voz de camila
+& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py --personaje pedro  # tu voz
+& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py                     # los 20
+.\generar-videos.ps1 -Reel 1 -Rehacer     # usa assets\voz\NN\NN-SS.wav si existe; si no, la voz de Windows
+```
+Reanuda solo (salta los audios ya hechos; `--rehacer` los repite). `-UsarVozWindows` ignora los clonados.
+
 ## Mejorar la calidad
 - Sin fotos ni clips los videos salen **solo con tarjetas de texto animadas** (funcionales pero simples).
 - Para subir el nivel, mira la hoja del reel y guarda cada foto/clip en `assets\NN\` con el **nombre exacto** (`04-02-1-clip.mp4`, `04-03-1-foto.jpg`). Se detectan solos al volver a ejecutar con `-Rehacer`. Las fotos de tu catálogo en wolfpatrol.cl sirven.
