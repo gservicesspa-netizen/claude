@@ -1,0 +1,78 @@
+{
+  "nombre": "13-regalo-de-navidad-para-tu-cuadrilla",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "¿QUÉ LE REGALAS",
+    "linea2": "A TU EQUIPO?",
+    "destacado": "NAVIDAD",
+    "etiqueta": "CON LOGO Y CON SU NOMBRE",
+    "tag": "REGALO ÚTIL"
+  },
+  "cierre": {
+    "gancho": "ETIQUETA A QUIEN DECIDE",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "El mejor regalo de Navidad para tu equipo: algo que usen todos los días, con su nombre y el logo de tu empresa. 🎄🐺 Etiqueta a quien decide el regalo en tu empresa.\nCotiza en wolfpatrol.cl · link en la bio.\n#RegaloEmpresa #RopaDeTrabajo #Navidad #Chile #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "¿Qué le regalas a tu equipo esta Navidad?",
+      "texto": "¿Qué le regalas a tu equipo esta Navidad?",
+      "titulo": "¿QUÉ LES REGALAS?",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Algo que usen todos los días.",
+      "texto": "Algo que usen todos los días.",
+      "titulo": "ALGO QUE USEN TODOS LOS DÍAS",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Con el logo de tu empresa y su nombre.",
+      "texto": "Con el logo de tu empresa y su nombre.",
+      "titulo": "CON LOGO Y CON SU NOMBRE",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Ropa de trabajo, e pe pe o un kit de verano.",
+      "texto": "Ropa de trabajo, EPP o un kit de verano.",
+      "titulo": "ROPA · EPP · KIT DE VERANO",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Factura, precio por volumen y despacho a todo Chile.",
+      "texto": "Factura, precio por volumen y despacho a todo Chile.",
+      "titulo": "FACTURA Y DESPACHO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Etiqueta a quien decide el regalo de tu empresa. Feliz Navidad, manada.",
+      "texto": "Etiqueta a quien decide el regalo de tu empresa. Feliz Navidad, manada.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

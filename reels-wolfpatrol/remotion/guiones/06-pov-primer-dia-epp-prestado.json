@@ -1,0 +1,87 @@
+{
+  "nombre": "06-pov-primer-dia-epp-prestado",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "POV: TU PRIMER DÍA",
+    "linea2": "EPP PRESTADO",
+    "destacado": "TALLA 40",
+    "etiqueta": "«ES LO QUE HAY»",
+    "tag": "¿CUÁL TE TOCÓ?"
+  },
+  "cierre": {
+    "gancho": "¿CUÁL TE TOCÓ A TI?",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "¿Cuál te tocó a ti? 🐺 Cuéntalo en los comentarios. Historia ilustrativa.\n#POV #faena #EPP #seguridadlaboral #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "pi o vi: es tu primer día y te pasan el equipo del turno anterior.",
+      "texto": "POV: es tu primer día y te pasan el equipo del turno anterior.",
+      "titulo": "POV: PRIMER DÍA",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "El casco, todavía sudado.",
+      "texto": "El casco, todavía sudado.",
+      "titulo": "EL CASCO… SUDADO",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Los lentes, rayados.",
+      "texto": "Los lentes, rayados.",
+      "titulo": "LOS LENTES… RAYADOS",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Los guantes, rotos.",
+      "texto": "Los guantes, rotos.",
+      "titulo": "LOS GUANTES… ROTOS",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Y los zapatos, talla cuarenta porque es lo que hay.",
+      "texto": "Y los zapatos, talla 40 porque es lo que hay.",
+      "titulo": "ZAPATOS TALLA 40",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tu equipo tiene que ser tuyo, estar en buen estado y calzar bien.",
+      "texto": "Tu equipo tiene que ser tuyo, estar en buen estado y calzar bien.",
+      "titulo": "TU EPP, TUYO Y BUENO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Cuéntanos cuál te tocó a ti. La manada se cuida.",
+      "texto": "Cuéntanos cuál te tocó a ti. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

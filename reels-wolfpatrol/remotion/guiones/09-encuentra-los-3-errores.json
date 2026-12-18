@@ -1,0 +1,78 @@
+{
+  "nombre": "09-encuentra-los-3-errores",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "ENCUENTRA",
+    "linea2": "LOS 3 ERRORES",
+    "destacado": "3",
+    "etiqueta": "EN ESTA FAENA",
+    "tag": "TIENES 5 SEGUNDOS"
+  },
+  "cierre": {
+    "gancho": "¿CUÁNTOS VISTE?",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "¿Cuántos errores viste? 👀 Responde con un número en los comentarios. 🐺\n#encuentraelerror #seguridadlaboral #EPP #faena #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "¿Cuántos errores de seguridad ves en esta foto? Tienes cinco segundos.",
+      "texto": "¿Cuántos errores de seguridad ves en esta foto? Tienes cinco segundos.",
+      "titulo": "¿CUÁNTOS ERRORES?",
+      "icono": "reloj",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tres, dos, uno...",
+      "texto": "Tres, dos, uno...",
+      "titulo": "5 · 4 · 3 · 2 · 1",
+      "icono": "reloj",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Error uno: lentes en la frente.",
+      "texto": "Error uno: lentes en la frente.",
+      "titulo": "1 · LENTES EN LA FRENTE",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Error dos: arnés flojo.",
+      "texto": "Error dos: arnés flojo.",
+      "titulo": "2 · ARNÉS FLOJO",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Error tres: la mano sin guante.",
+      "texto": "Error tres: la mano sin guante.",
+      "titulo": "3 · SIN GUANTES",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "¿Viste los tres? Dime cuántos encontraste en los comentarios.",
+      "texto": "¿Viste los tres? Dime cuántos encontraste en los comentarios.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

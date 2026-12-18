@@ -1,0 +1,87 @@
+{
+  "nombre": "14-5-reglas-que-no-se-negocian-2027",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "5 REGLAS QUE",
+    "linea2": "NO SE NEGOCIAN",
+    "destacado": "2027",
+    "etiqueta": "SEGURIDAD EN FAENA",
+    "tag": "GUÁRDALAS"
+  },
+  "cierre": {
+    "gancho": "SÍGUENOS PARA EL 2027",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "5 reglas que no se negocian en 2027. 🐺 Síguenos para empezar el año con la manada.\n#2027 #seguridadlaboral #prevencionderiesgos #EPP #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Cinco reglas de seguridad que no se negocian en dos mil veintisiete.",
+      "texto": "Cinco reglas de seguridad que no se negocian en 2027.",
+      "titulo": "5 REGLAS PARA 2027",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Uno: revisa el arnés antes de subir.",
+      "texto": "Uno: revisa el arnés antes de subir.",
+      "titulo": "1 · REVISA EL ARNÉS",
+      "icono": "escudo",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Dos: si dejó de sudar y está rojo, llama al uno, tres, uno.",
+      "texto": "Dos: si dejó de sudar y está rojo, llama al 131.",
+      "titulo": "2 · SI NO SUDA: 131",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tres: los tapones se ponen bien o no sirven.",
+      "texto": "Tres: los tapones se ponen bien o no sirven.",
+      "titulo": "4 · EL POLVO DAÑA",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Cuatro: el polvo que no ves, igual daña.",
+      "texto": "Cuatro: el polvo que no ves, igual daña.",
+      "titulo": "5 · QUE CALCE",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Cinco: el e pe pe tiene que calzar, y tiene que ser tuyo.",
+      "texto": "Cinco: el EPP tiene que calzar, y tiene que ser tuyo.",
+      "titulo": "5 · TU EPP TIENE QUE CALZAR",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Síguenos para empezar el dos mil veintisiete con la manada. Feliz año.",
+      "texto": "Síguenos para empezar el 2027 con la manada. Feliz año.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "nombre": "04-probamos-casco-vs-perno",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "SANDI SIN CASCO",
+    "linea2": "CONTRA UN PERNO",
+    "destacado": "2 FINALES",
+    "etiqueta": "SANDI LO PROBÓ POR TI",
+    "tag": "MIRA EL FINAL"
+  },
+  "cierre": {
+    "gancho": "SEGUIMOS PROBANDO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Mismo perno, misma altura. Sandi sin casco vs. con casco. 🍉⛑️ Seguimos probando EPP con Sandi: síguenos para no perdértelo. 🐺\nPrueba controlada, no la repitas con personas.\n#probamos #casco #EPP #seguridadlaboral #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "¿Qué le pasa a Sandi si cae un perno y no tiene casco?",
+      "texto": "¿Qué le pasa a Sandi si cae un perno y no tiene casco?",
+      "titulo": "SANDI SIN CASCO",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Mira.",
+      "texto": "Mira.",
+      "titulo": "MIRA",
+      "icono": "ojo",
+      "emocion": "neutral",
+      "gesto": "explica",
+      "fx": "impacto"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Ahora, Sandi con casco.",
+      "texto": "Ahora, Sandi con casco.",
+      "titulo": "AHORA, CON CASCO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "El casco absorbe y reparte el golpe.",
+      "texto": "El casco absorbe y reparte el golpe.",
+      "titulo": "EL CASCO REPARTE EL GOLPE",
+      "icono": "escudo",
+      "emocion": "feliz",
+      "gesto": "explica",
+      "fx": "impacto"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Y si el casco ya tiene grietas, ya no protege igual.",
+      "texto": "Y si el casco ya tiene grietas, ya no protege igual.",
+      "titulo": "¿CON GRIETAS?",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala",
+      "fx": "impacto"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Prueba controlada. No lo repitas con personas.",
+      "texto": "Prueba controlada. No lo repitas con personas.",
+      "titulo": "PRUEBA CONTROLADA",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Seguimos probando e pe pe con Sandi. Síguenos para no perdértelo.",
+      "texto": "Seguimos probando EPP con Sandi. Síguenos para no perdértelo.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nombre": "20-detras-de-camara-kit-de-una-cuadrilla",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "taller",
+  "portada": {
+    "linea1": "ASÍ ARMAMOS",
+    "linea2": "EL KIT DE UNA CUADRILLA",
+    "destacado": "4 PASOS",
+    "etiqueta": "DE LA ORDEN AL DESPACHO",
+    "tag": "DETRÁS DE CÁMARA"
+  },
+  "cierre": {
+    "gancho": "SÍGUENOS: PRÓXIMO PEDIDO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Así armamos el kit de una cuadrilla, de la orden al despacho. 📦🐺 Síguenos para ver el próximo pedido.\n#detrasdecamara #EPP #ropadetrabajo #Chile #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Llega un pedido para toda una cuadrilla. Así lo armamos.",
+      "texto": "Llega un pedido para toda una cuadrilla. Así lo armamos.",
+      "titulo": "LLEGA UN PEDIDO",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Uno: elegimos el e pe pe según el riesgo de cada trabajo.",
+      "texto": "Uno: elegimos el EPP según el riesgo de cada trabajo.",
+      "titulo": "1 · SEGÚN EL RIESGO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Dos: revisamos talla y cantidad, persona por persona.",
+      "texto": "Dos: revisamos talla y cantidad, persona por persona.",
+      "titulo": "2 · TALLA Y CANTIDAD",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tres: lo empacamos con cuidado.",
+      "texto": "Tres: lo empacamos con cuidado.",
+      "titulo": "3 · EMPAQUE",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Cuatro: despacho a todo Chile, con factura.",
+      "texto": "Cuatro: despacho a todo Chile, con factura.",
+      "titulo": "4 · DESPACHO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Síguenos para ver el próximo pedido. La manada se cuida.",
+      "texto": "Síguenos para ver el próximo pedido. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

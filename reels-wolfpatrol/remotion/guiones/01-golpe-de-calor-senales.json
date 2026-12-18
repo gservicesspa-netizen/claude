@@ -1,0 +1,105 @@
+{
+  "nombre": "01-golpe-de-calor-senales",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "calor",
+  "portada": {
+    "linea1": "DEJÓ DE SUDAR",
+    "linea2": "Y ESTÁ ROJO",
+    "destacado": "131",
+    "etiqueta": "LLAMA AL SAMU",
+    "tag": "ES GOLPE DE CALOR"
+  },
+  "cierre": {
+    "gancho": "MÁNDASELO A TU CUADRILLA",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Dejó de sudar y está rojo: no es cansancio. 🚨 Guarda las 3 señales y mándaselas a tu cuadrilla. 🐺\nFuente: ISL, campaña verano 2025–2026 [VERIFICAR vigencia]. No reemplaza la atención médica. SAMU 131.\n#golpedecalor #calorextremo #primerosauxilios #seguridadlaboral #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "¿Tu compañero dejó de sudar y está rojo? No es cansancio.",
+      "texto": "¿Tu compañero dejó de sudar y está rojo? No es cansancio.",
+      "titulo": "DEJÓ DE SUDAR",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Es golpe de calor. Cada minuto cuenta.",
+      "texto": "Es golpe de calor. Cada minuto cuenta.",
+      "titulo": "ES GOLPE DE CALOR",
+      "icono": "reloj",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Uno: piel roja y caliente.",
+      "texto": "Uno: piel roja y caliente.",
+      "titulo": "1 · PIEL ROJA Y CALIENTE",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Dos: confusión y pulso acelerado.",
+      "texto": "Dos: confusión y pulso acelerado.",
+      "titulo": "2 · CONFUSIÓN Y PULSO",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Ahora lo importante: los primeros segundos.",
+      "texto": "Ahora lo importante: los primeros segundos.",
+      "titulo": "LO IMPORTANTE",
+      "icono": "reloj",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Uno: llama al samu, el uno, tres, uno.",
+      "texto": "Uno: llama al SAMU, el 131.",
+      "titulo": "1 · LLAMA AL 131",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Dos: a la sombra, y piel mojada con agua fresca.",
+      "texto": "Dos: a la sombra, y piel mojada con agua fresca.",
+      "titulo": "2 · SOMBRA + AGUA",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tres: no lo dejes solo. Confundido o vomitando: nada de líquidos.",
+      "texto": "Tres: no lo dejes solo. Confundido o vomitando: nada de líquidos.",
+      "titulo": "3 · NO LO DEJES SOLO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Mándaselo a tu cuadrilla. La manada se cuida.",
+      "texto": "Mándaselo a tu cuadrilla. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

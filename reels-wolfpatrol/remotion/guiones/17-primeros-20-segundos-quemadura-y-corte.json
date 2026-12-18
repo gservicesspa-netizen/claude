@@ -1,0 +1,87 @@
+{
+  "nombre": "17-primeros-20-segundos-quemadura-y-corte",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "PRIMEROS",
+    "linea2": "20 SEGUNDOS",
+    "destacado": "20 SEG",
+    "etiqueta": "QUEMADURA Y CORTE",
+    "tag": "SAMU 131"
+  },
+  "cierre": {
+    "gancho": "SÍGUENOS: PRÓXIMO EPISODIO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Primeros 20 segundos, episodio 2: quemadura y corte. 🐺 Síguenos para el próximo episodio.\nNo reemplaza la atención médica. SAMU 131.\n#PrimerosAuxilios #seguridadlaboral #prevencionderiesgos #faena #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Primeros veinte segundos: quemadura y corte.",
+      "texto": "Primeros veinte segundos: quemadura y corte.",
+      "titulo": "PRIMEROS 20 SEGUNDOS",
+      "icono": "reloj",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Quemadura: enfría con agua fresca corriente varios minutos.",
+      "texto": "Quemadura: enfría con agua fresca corriente varios minutos.",
+      "titulo": "QUEMADURA: AGUA FRESCA",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Sin hielo, y no revientes las ampollas.",
+      "texto": "Sin hielo, y no revientes las ampollas.",
+      "titulo": "SIN HIELO",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Corte: presión directa con un paño limpio.",
+      "texto": "Corte: presión directa con un paño limpio.",
+      "titulo": "CORTE: PRESIÓN DIRECTA",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Si sangra mucho, es grande o es profunda: urgencia, uno, tres, uno.",
+      "texto": "Si sangra mucho, es grande o es profunda: urgencia, 131.",
+      "titulo": "SI ES GRANDE: 131",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Esto no reemplaza la atención médica.",
+      "texto": "Esto no reemplaza la atención médica.",
+      "titulo": "NO REEMPLAZA AL MÉDICO",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Síguenos para el próximo episodio. La manada se cuida.",
+      "texto": "Síguenos para el próximo episodio. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

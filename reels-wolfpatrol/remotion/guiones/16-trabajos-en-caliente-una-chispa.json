@@ -1,0 +1,79 @@
+{
+  "nombre": "16-trabajos-en-caliente-una-chispa",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "incendio",
+  "portada": {
+    "linea1": "UNA CHISPA",
+    "linea2": "BASTA",
+    "destacado": "4 PASOS",
+    "etiqueta": "ANTES DE SOLDAR",
+    "tag": "TRABAJO EN CALIENTE"
+  },
+  "cierre": {
+    "gancho": "GUÁRDALO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Una chispa basta. 🔥 Guarda los 4 pasos para tu próximo trabajo en caliente. 🐺\n#TrabajosEnCaliente #soldadura #PrevencionDeIncendios #seguridadlaboral #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Una chispa de esmeril o soldadura puede partir un incendio.",
+      "texto": "Una chispa de esmeril o soldadura puede partir un incendio.",
+      "titulo": "UNA CHISPA BASTA",
+      "icono": "chispa",
+      "emocion": "sorpresa",
+      "gesto": "senala",
+      "fx": "chispas"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Uno: retira todo lo inflamable del área.",
+      "texto": "Uno: retira todo lo inflamable del área.",
+      "titulo": "1 · RETIRA LO INFLAMABLE",
+      "icono": "despeja",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Dos: extintor cargado y a la mano.",
+      "texto": "Dos: extintor cargado y a la mano.",
+      "titulo": "2 · EXTINTOR A LA MANO",
+      "icono": "extintor",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tres: una persona vigilando dónde caen las chispas.",
+      "texto": "Tres: una persona vigilando dónde caen las chispas.",
+      "titulo": "3 · ALGUIEN VIGILA",
+      "icono": "ojo",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Cuatro: revisa el lugar un rato después de terminar.",
+      "texto": "Cuatro: revisa el lugar un rato después de terminar.",
+      "titulo": "4 · REVISA DESPUÉS",
+      "icono": "reloj",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Guárdalo para tu próximo trabajo en caliente. La manada se cuida.",
+      "texto": "Guárdalo para tu próximo trabajo en caliente. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

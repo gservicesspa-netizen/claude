@@ -1,0 +1,87 @@
+{
+  "nombre": "08-5-epp-mal-puestos",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "taller",
+  "portada": {
+    "linea1": "5 EPP",
+    "linea2": "MAL PUESTOS",
+    "destacado": "5",
+    "etiqueta": "ERRORES COMUNES",
+    "tag": "REVISA EL TUYO"
+  },
+  "cierre": {
+    "gancho": "GUÁRDALO Y REVISA EL TUYO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "¿Cuál de los 5 estás usando mal? 🐺 Guárdalo y revísalo antes del próximo turno.\n#EPP #seguridadlaboral #prevencionderiesgos #faena #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Tener e pe pe no es estar protegido. Cinco que casi todos usan mal.",
+      "texto": "Tener EPP no es estar protegido. Cinco que casi todos usan mal.",
+      "titulo": "5 EPP MAL PUESTOS",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Uno: tapones a medias. Si zumban, no sellan.",
+      "texto": "Uno: tapones a medias. Si zumban, no sellan.",
+      "titulo": "1 · TAPONES A MEDIAS",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Dos: lentes en la frente. Ahí no protegen.",
+      "texto": "Dos: lentes en la frente. Ahí no protegen.",
+      "titulo": "2 · LENTES EN LA FRENTE",
+      "icono": "check",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Tres: casco ladeado o con la correa suelta.",
+      "texto": "Tres: casco ladeado o con la correa suelta.",
+      "titulo": "3 · CASCO LADEADO",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Cuatro: arnés flojo. Un arnés flojo no sujeta bien.",
+      "texto": "Cuatro: arnés flojo. Un arnés flojo no sujeta bien.",
+      "titulo": "4 · ARNÉS FLOJO",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Cinco: guante equivocado para el riesgo.",
+      "texto": "Cinco: guante equivocado para el riesgo.",
+      "titulo": "5 · GUANTE EQUIVOCADO",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Guárdalo y revisa el tuyo antes de partir.",
+      "texto": "Guárdalo y revisa el tuyo antes de partir.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

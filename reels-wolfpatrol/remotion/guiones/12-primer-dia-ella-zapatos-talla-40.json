@@ -1,0 +1,69 @@
+{
+  "nombre": "12-primer-dia-ella-zapatos-talla-40",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "SU PRIMER DÍA",
+    "linea2": "EN FAENA",
+    "destacado": "TALLA 40",
+    "etiqueta": "EL EPP TIENE QUE CALZAR",
+    "tag": "HISTORIA ILUSTRATIVA"
+  },
+  "cierre": {
+    "gancho": "ETIQUETA A LA COMPAÑERA",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "En faena también hay mujeres, y su EPP tiene que calzar. 👢🐺 Etiqueta a la compañera que necesita ver esto.\nHistoria ilustrativa.\n#EPPmujer #mujeresenfaena #mujeresenmineria #seguridadlaboral #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Primer día: le pasan zapatos talla cuarenta.",
+      "texto": "Primer día: le pasan zapatos talla 40.",
+      "titulo": "TALLA 40",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Se tropieza, le salen ampollas y termina el día agotada.",
+      "texto": "Se tropieza, le salen ampollas y termina el día agotada.",
+      "titulo": "TROPIEZOS Y AMPOLLAS",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Un zapato grande no solo incomoda: te hace caer.",
+      "texto": "Un zapato grande no solo incomoda: te hace caer.",
+      "titulo": "TE HACE CAER",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Existe e pe pe para mujer: calzado desde la talla treinta y cinco y chalecos que calzan.",
+      "texto": "Existe EPP para mujer: calzado desde la talla 35 y chalecos que calzan.",
+      "titulo": "EPP PARA MUJER",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Etiqueta a la compañera que necesita ver esto. La manada se cuida.",
+      "texto": "Etiqueta a la compañera que necesita ver esto. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

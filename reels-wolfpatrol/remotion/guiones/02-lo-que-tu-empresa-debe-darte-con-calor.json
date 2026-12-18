@@ -1,0 +1,96 @@
+{
+  "nombre": "02-lo-que-tu-empresa-debe-darte-con-calor",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "calor",
+  "portada": {
+    "linea1": "SI TU JEFE NO TE DIO ESTO",
+    "linea2": "NO TE ESTÁ CUMPLIENDO",
+    "destacado": "4 COSAS",
+    "etiqueta": "OBLIGATORIAS CON CALOR",
+    "tag": "REVISA TU PEGA"
+  },
+  "cierre": {
+    "gancho": "MÁNDASELO A TU JEFE",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Con calor extremo, esto lo debe entregar tu empresa. ☀️ Si te falta algo, mándaselo a tu jefe. 🐺\nFuente: Dirección del Trabajo [VERIFICAR vigencia y montos antes de publicar].\n#calorextremo #derechoslaborales #seguridadlaboral #EPP #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "Si tu jefe no te dio esto, no te está cumpliendo.",
+      "texto": "Si tu jefe no te dio esto, no te está cumpliendo.",
+      "titulo": "SI NO TE LO DIERON…",
+      "icono": "ojo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Con calor extremo, protegerte es obligación, no favor.",
+      "texto": "Con calor extremo, protegerte es obligación, no favor.",
+      "titulo": "ES OBLIGACIÓN, NO FAVOR",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Uno: bloqueador, factor treinta o más. En construcción, cincuenta.",
+      "texto": "Uno: bloqueador, factor 30 o más. En construcción, 50.",
+      "titulo": "1 · BLOQUEADOR FPS 30+",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Dos: lentes con filtro u ve.",
+      "texto": "Dos: lentes con filtro UV.",
+      "titulo": "2 · LENTES CON FILTRO UV",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Tres: legionario que cubra nuca y cuello.",
+      "texto": "Tres: legionario que cubra nuca y cuello.",
+      "titulo": "3 · LEGIONARIO",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Cuatro: agua fresca, sombra y pausas.",
+      "texto": "Cuatro: agua fresca, sombra y pausas.",
+      "titulo": "4 · AGUA, SOMBRA, PAUSAS",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Si no cumplen: multa de tres a sesenta u te eme.",
+      "texto": "Si no cumplen: multa de 3 a 60 UTM.",
+      "titulo": "MULTA 3–60 UTM",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Mándaselo a tu jefe. La manada se cuida.",
+      "texto": "Mándaselo a tu jefe. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

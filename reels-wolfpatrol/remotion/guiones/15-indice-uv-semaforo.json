@@ -1,0 +1,87 @@
+{
+  "nombre": "15-indice-uv-semaforo",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "calor",
+  "portada": {
+    "linea1": "EL SEMÁFORO",
+    "linea2": "DEL SOL",
+    "destacado": "UV",
+    "etiqueta": "QUÉ HACER EN CADA COLOR",
+    "tag": "GUÁRDALO"
+  },
+  "cierre": {
+    "gancho": "GUÁRDALO PARA EL VERANO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "El semáforo del sol para trabajar al aire libre. ☀️ Guárdalo para todo el verano. 🐺\n[VERIFICAR rangos contra la escala OMS/DMC antes de publicar].\n#IndiceUV #proteccionsolar #trabajoalairelibre #seguridadlaboral #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "El semáforo del sol: qué hacer en cada color del índice u ve.",
+      "texto": "El semáforo del sol: qué hacer en cada color del índice UV.",
+      "titulo": "EL SEMÁFORO DEL SOL",
+      "icono": "",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Verde, u ve uno a dos, bajo: lentes y listo.",
+      "texto": "Verde, UV 1 a 2, bajo: lentes y listo.",
+      "titulo": "VERDE · UV 1–2",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Amarillo, tres a cinco: bloqueador y gorro.",
+      "texto": "Amarillo, 3 a 5: bloqueador y gorro.",
+      "titulo": "AMARILLO · UV 3–5",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Naranja, seis a siete: sombra al mediodía y nuca cubierta.",
+      "texto": "Naranja, 6 a 7: sombra al mediodía y nuca cubierta.",
+      "titulo": "NARANJA · UV 6–7",
+      "icono": "",
+      "emocion": "neutral",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Rojo, ocho a diez: menos exposición y pausas a la sombra.",
+      "texto": "Rojo, 8 a 10: menos exposición y pausas a la sombra.",
+      "titulo": "ROJO · UV 8–10",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Violeta, once o más: evita el sol directo.",
+      "texto": "Violeta, 11 o más: evita el sol directo.",
+      "titulo": "VIOLETA · UV 11+",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Guárdalo para el verano. La manada se cuida.",
+      "texto": "Guárdalo para el verano. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

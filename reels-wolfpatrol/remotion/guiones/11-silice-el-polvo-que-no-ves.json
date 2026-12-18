@@ -1,0 +1,78 @@
+{
+  "nombre": "11-silice-el-polvo-que-no-ves",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "obra",
+  "portada": {
+    "linea1": "EL POLVO",
+    "linea2": "QUE NO VES",
+    "destacado": "SÍLICE",
+    "etiqueta": "LA SILICOSIS NO TIENE CURA",
+    "tag": "NO TE LA BAJES"
+  },
+  "cierre": {
+    "gancho": "MÁNDASELO AL QUE CORTA SIN MÁSCARA",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "El polvo de sílice no se ve, no se siente… y la silicosis no tiene cura. 😷 Mándaselo al que corta sin máscara. 🐺\n#silicosis #proteccionrespiratoria #EPP #construccion #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "El polvo que más daña es el que no ves ni sientes.",
+      "texto": "El polvo que más daña es el que no ves ni sientes.",
+      "titulo": "EL POLVO QUE NO VES",
+      "icono": "ojo",
+      "emocion": "sorpresa",
+      "gesto": "sorpresa"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Cortar hormigón, cerámica o piedra suelta polvo de sílice.",
+      "texto": "Cortar hormigón, cerámica o piedra suelta polvo de sílice.",
+      "titulo": "HORMIGÓN · CERÁMICA · PIEDRA",
+      "icono": "chispa",
+      "emocion": "serio",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "La silicosis no tiene cura.",
+      "texto": "La silicosis no tiene cura.",
+      "titulo": "LA SILICOSIS NO TIENE CURA",
+      "icono": "ojo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Usa respirador con el filtro correcto y que selle bien en la cara.",
+      "texto": "Usa respirador con el filtro correcto y que selle bien en la cara.",
+      "titulo": "RESPIRADOR + FILTRO CORRECTO",
+      "icono": "careta",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Y no te lo bajes para hablar.",
+      "texto": "Y no te lo bajes para hablar.",
+      "titulo": "NO TE LO BAJES PARA HABLAR",
+      "icono": "careta",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Mándaselo al que corta sin máscara. La manada se cuida.",
+      "texto": "Mándaselo al que corta sin máscara. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}

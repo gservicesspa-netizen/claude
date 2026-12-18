@@ -1,0 +1,87 @@
+{
+  "nombre": "07-el-companero-que-se-saca-todo",
+  "formato": "personajes",
+  "reparto": [
+    "camila",
+    "pedro"
+  ],
+  "fondo": "taller",
+  "portada": {
+    "linea1": "EL QUE SE SACA TODO",
+    "linea2": "«UN RATITO»",
+    "destacado": "UN RATITO",
+    "etiqueta": "SE PAGA CARO",
+    "tag": "MÁNDASELO"
+  },
+  "cierre": {
+    "gancho": "MÁNDASELO A ESE COMPAÑERO",
+    "web": "wolfpatrol.cl",
+    "linea": "Despacho a todo Chile · Factura · Precio por volumen"
+  },
+  "caption": "Hay uno en cada cuadrilla. 🐺 Mándaselo al compañero que se saca todo «un ratito». Historia ilustrativa.\n#seguridadlaboral #EPP #faena #proteccionauditiva #WolfPatrol",
+  "escenas": [
+    {
+      "personaje": "camila",
+      "voz": "¿Hay uno en tu cuadrilla que se saca todo un ratito?",
+      "texto": "¿Hay uno en tu cuadrilla que se saca todo «un ratito»?",
+      "titulo": "EL QUE SE SACA TODO",
+      "icono": "escudo",
+      "emocion": "sorpresa",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Se saca los tapones.",
+      "texto": "Se saca los tapones.",
+      "titulo": "SE SACA LOS TAPONES",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Se baja la máscara.",
+      "texto": "Se baja la máscara.",
+      "titulo": "SE BAJA LA MÁSCARA",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Se saca los lentes para medir.",
+      "texto": "Se saca los lentes para medir.",
+      "titulo": "SE SACA LOS LENTES",
+      "icono": "ojo",
+      "emocion": "preocupado",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Ese ratito se paga: oído, pulmones, ojos.",
+      "texto": "Ese ratito se paga: oído, pulmones, ojos.",
+      "titulo": "ESE RATITO SE PAGA",
+      "icono": "escudo",
+      "emocion": "serio",
+      "gesto": "senala"
+    },
+    {
+      "personaje": "pedro",
+      "voz": "Pausa, aléjate del ruido o del polvo, y ahí hablas.",
+      "texto": "Pausa, aléjate del ruido o del polvo, y ahí hablas.",
+      "titulo": "PAUSA Y ALÉJATE",
+      "icono": "check",
+      "emocion": "feliz",
+      "gesto": "explica"
+    },
+    {
+      "personaje": "camila",
+      "voz": "Mándaselo al compañero que lo hace. La manada se cuida.",
+      "texto": "Mándaselo al compañero que lo hace. La manada se cuida.",
+      "titulo": "",
+      "icono": "",
+      "emocion": "feliz",
+      "gesto": "pulgar"
+    }
+  ]
+}
