@@ -28,7 +28,7 @@ cd ruta\a\reels-wolfpatrol
 Set-ExecutionPolicy -Scope Process Bypass      # solo para esta ventana
 .\generar-videos.ps1 -Reel 1 -SoloTarjetas     # prueba rápida: dibuja las tarjetas en salida\
 .\generar-videos.ps1 -Reel 1                   # primer video completo
-.\generar-videos.ps1                           # los 20
+.\generar-videos.ps1                           # los 20, cada escena con su personaje
 ```
 Resultado: `salida\NN-slug\NN-slug.mp4` (1080×1920, 30 fps) + `portada.png`.
 
@@ -37,11 +37,12 @@ Opciones: `-Reel 1,4,9` · `-SinVoz` · `-ListarVoces` · `-Voz Sabina` · `-Vel
 ## Voz clonada (VoxCPM2, local, sin tokens)
 Usa el mismo VoxCPM y `personajes.json` de `videos instagram\wolfpatrol-video`. Un audio por escena:
 ```powershell
-& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py --reel 1          # voz de camila
+& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py --reel 1          # auto: camila (voz femenina) y pedro (tu voz) segun el guion
 & "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py --personaje pedro  # tu voz
-& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py                     # los 20
+& "C:\Users\Gustavo\VoxCPM\.venv\Scripts\python.exe" herramientas\voces-lote.py                     # los 20, cada escena con su personaje
 .\generar-videos.ps1 -Reel 1 -Rehacer     # usa assets\voz\NN\NN-SS.wav si existe; si no, la voz de Windows
 ```
+Por defecto (`--personaje auto`) cada escena usa el personaje de `remotion\guiones\NN-slug.json`: **camila** = voz femenina, **pedro** = tu voz. Con `--personaje pedro` (o camila) fuerzas una sola voz.
 Reanuda solo (salta los audios ya hechos; `--rehacer` los repite). `-UsarVozWindows` ignora los clonados.
 
 ## Mejorar la calidad
